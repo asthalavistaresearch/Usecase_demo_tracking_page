@@ -1,9 +1,9 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-11-30T10:56:11.032Z",
+  "timestamp": "2026-12-01T18:28:31.407Z",
   "categories": {
     "news": {
-      "count": 6,
+      "count": 3,
       "items": [
         {
           "subject": "OpenAI asked me to assess GPT-2 before its release. The stakes are even higher now",
@@ -31,33 +31,6 @@
           "extras": {
             "data_origin": "OpenAI News"
           }
-        },
-        {
-          "subject": "The One-Person Biotech | OpenAI Life Sciences",
-          "body": "What happens when scientists are no longer limited by human attention? OpenAI’s Joy Jiao and Ashoka Rajendra join a16z’s Jay Rughani and Jorge Conde to discuss how AI and thousands of parallel agents could reshape drug discovery and development.\nThey trace OpenAI’s life sciences work from scientific reasoning to the acquisition of Orchestra Bio, and how agents could search biological data, manage clinical trials, and navigate regulatory and manufacturing workflows.\nThey also discuss AI’s role in solving difficult diagnoses and a future where a single person could potentially launch and advance multiple biotech programs.",
-          "timestamp": "2026-11-24T04:00:02",
-          "url": "https://a16z.simplecast.com/episodes/the-one-person-biotech-openai-life-sciences-TrZddFUB",
-          "extras": {
-            "data_origin": "a16z"
-          }
-        },
-        {
-          "subject": "OpenAI and Cisco introduce Shirudo",
-          "body": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-          "timestamp": "2026-11-24T04:00:02",
-          "url": "https://openai.com/index/introducing-shirudo",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "Connected intelligence for in-house legal",
-          "body": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-          "timestamp": "2026-11-24T04:00:02",
-          "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
         }
       ]
     },
@@ -66,5 +39,5 @@
       "items": []
     }
   },
-  "summary": "**Summary of Key Developments:**\n\nHere are 5 key developments, along with a trend, that summarize the recent news related to OpenAI:\n\n* **OpenAI releases Codex and Astra for public use**: OpenAI has made its Codex and Astra tools available to the public. Codex is an AI model that can summarize text and generate code, while Astra is a tool used to search for exoplanets in public data from NASA's Kepler and TESS space telescopes.\n* **Introduction of Shirudo by OpenAI and Cisco**: OpenAI and Cisco have introduced a new open-source runtime for Linux called Shirudo. This tool helps teams protect running systems while they roll out patches.\n* **Expansion of AI capabilities in biotech and life sciences**: OpenAI is working to apply AI to biotech and life sciences, potentially enabling a single person to launch and advance multiple biotech programs.\n* **Integration of AI with other tools and services**: OpenAI is integrating its AI models with other tools and services, such as Clay, to provide users with a more comprehensive experience and increased productivity.\n* **Increased focus on collaboration and application**: OpenAI is highlighting the potential for AI to be used in various industries and applications, including in-house legal teams and sales teams.\n\n**Trend:** Increased focus on collaboration and application - OpenAI is focusing on developing and marketing its AI models for use in various industries and applications, working with other companies such as Cisco and Clay to integrate its technology with other tools and services."
+  "summary": "**Key Developments:**\n\n* **OpenAI Releases Assessment on GPT-2:** OpenAI executive Sarah Kreps highlighted the importance of assessing language models like GPT-2 before their release, emphasizing the stakes have increased for AI safety and regulation.\n* **OpenAI Supports Astronomical Research:** OpenAI's Codex and Astra tools were used to search for distant planets in public data from NASA's Kepler and TESS space telescopes, showcasing the potential applications of AI in space exploration.\n* **ChatGPT and Codex Integration for Sales Teams:** Clay has integrated ChatGPT and Codex to help sales teams turn data into actionable insights, using GPT-6 models for reasoning and decision-making.\n\n**Insights:**\n\n* The use of AI in space exploration highlights the potential of language models like Codex and Astra in uncovering new scientific discoveries.\n* The integration of ChatGPT and Codex with sales teams demonstrates the growing use of AI in business decision-making and research.\n\n**Trend:** The increasing importance of AI safety and regulation is becoming a significant concern, as evidenced by OpenAI's emphasis on assessing models like GPT-2 before release. This trend will likely lead to further research and efforts in developing safe and responsible AI practices."
 }
