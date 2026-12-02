@@ -1,10 +1,55 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-01T18:28:31.407Z",
+  "timestamp": "2026-12-02T23:43:03.488Z",
   "categories": {
     "news": {
-      "count": 3,
+      "count": 6,
       "items": [
+        {
+          "subject": "OpenAI and AWS expand partnership at re:Invent",
+          "body": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+          "timestamp": "2026-12-02T04:00:01",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: AdLab AI",
+          "body": "The ad tracker you run from Claude or ChatGPT",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/adlab-ai",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: VideoGen ChatGPT Plugin",
+          "body": "Generate and edit videos in ChatGPT; ChatGPT video generator",
+          "timestamp": "2026-12-01T08:54:02",
+          "url": "https://www.producthunt.com/products/videogen",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Netomi unlocks the agentic web for the enterprise",
+          "body": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+          "timestamp": "2026-12-01T04:00:01",
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "People must remain in control of the future",
+          "body": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+          "timestamp": "2026-12-01T04:00:01",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
         {
           "subject": "OpenAI asked me to assess GPT-2 before its release. The stakes are even higher now",
           "body": "There are limits to technological genius.",
@@ -12,24 +57,6 @@
           "url": "https://fortune.com/2026/11/24/sarah-kreps-openai-anthropic-drones-political-consequences/",
           "extras": {
             "data_origin": "Fortune"
-          }
-        },
-        {
-          "subject": "Searching for distant planets with Astra",
-          "body": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-          "timestamp": "2026-11-25T04:00:02",
-          "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "Clay helps sales teams win with Codex and ChatGPT",
-          "body": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-          "timestamp": "2026-11-25T04:00:02",
-          "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-          "extras": {
-            "data_origin": "OpenAI News"
           }
         }
       ]
@@ -39,5 +66,5 @@
       "items": []
     }
   },
-  "summary": "**Key Developments:**\n\n* **OpenAI Releases Assessment on GPT-2:** OpenAI executive Sarah Kreps highlighted the importance of assessing language models like GPT-2 before their release, emphasizing the stakes have increased for AI safety and regulation.\n* **OpenAI Supports Astronomical Research:** OpenAI's Codex and Astra tools were used to search for distant planets in public data from NASA's Kepler and TESS space telescopes, showcasing the potential applications of AI in space exploration.\n* **ChatGPT and Codex Integration for Sales Teams:** Clay has integrated ChatGPT and Codex to help sales teams turn data into actionable insights, using GPT-6 models for reasoning and decision-making.\n\n**Insights:**\n\n* The use of AI in space exploration highlights the potential of language models like Codex and Astra in uncovering new scientific discoveries.\n* The integration of ChatGPT and Codex with sales teams demonstrates the growing use of AI in business decision-making and research.\n\n**Trend:** The increasing importance of AI safety and regulation is becoming a significant concern, as evidenced by OpenAI's emphasis on assessing models like GPT-2 before release. This trend will likely lead to further research and efforts in developing safe and responsible AI practices."
+  "summary": "**Key Developments and Insight:**\n\n* **OpenAI and AWS Partnership Expansion:** OpenAI and AWS are expanding their partnership to help enterprises strengthen their cyber defenses and bring AI into production. This strategic alliance indicates a growing demand for AI-driven solutions and OpenAI's increasing efforts to make AI more accessible to enterprises.\n* **Launch of AdLab AI and VideoGen ChatGPT Plugin:** AdLab AI, a new product from an unknown entity launched on Product Hunt, utilizes Claude or ChatGPT for ad tracking. Similarly, the VideoGen ChatGPT Plugin allows users to generate and edit videos within ChatGPT. These launches highlight the growing interest in AI-powered tools for creative and marketing purposes.\n* **Netomi Unlocks Agentic Web for Enterprises:** Netomi's Agentic Digital Experience Studio utilizes OpenAI's frontier intelligence to shape a brand's digital world. This development indicates OpenAI's expanding influence in the enterprise sector and its potential to revolutionize digital experiences.\n* **AI Safety Standards and Control:** OpenAI has proposed starting points for shared AI safety standards to ensure humans remain in control as AI becomes more capable. This emphasizes the growing focus on AI ethics and the industry's efforts to mitigate potential risks.\n* **Reflections on AI Consequences:** A published article by Fortune highlights the importance of assessing AI risks and consequences before release, such as the impact of GPT-2. This serves as a reminder of the need for careful consideration and collaboration when developing and deploying AI technologies."
 }
