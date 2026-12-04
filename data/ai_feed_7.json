@@ -1,10 +1,91 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-02T23:43:03.488Z",
+  "timestamp": "2026-12-04T02:46:39.849Z",
   "categories": {
     "news": {
-      "count": 6,
+      "count": 14,
       "items": [
+        {
+          "subject": "Product Hunt Launch: athletedata MCP",
+          "body": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
+          "timestamp": "2026-12-03T09:21:02",
+          "url": "https://www.producthunt.com/products/athletedata-mcp",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: siliXon",
+          "body": "Design and order circuit boards from ChatGPT or Claude",
+          "timestamp": "2026-12-03T09:21:02",
+          "url": "https://www.producthunt.com/products/silixon",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "The demand for frontier intelligence",
+          "body": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+          "timestamp": "2026-12-03T05:31:02",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "body": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+          "timestamp": "2026-12-03T05:31:02",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "Joint statement on transition to post-quantum cryptography",
+          "body": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U. S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+          "timestamp": "2026-12-03T05:31:02",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+          "body": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+          "timestamp": "2026-12-03T05:31:02",
+          "url": "https://openai.com/business/customer-stories/godaddy",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "Bringing dots to more people in ChatGPT",
+          "body": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+          "timestamp": "2026-12-03T05:31:02",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+          "body": "In just one year, the U. S. Department of Energy (DOE)’s Genesis Mission...",
+          "timestamp": "2026-12-03T05:31:02",
+          "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+          "extras": {
+            "data_origin": "NVIDIA News"
+          }
+        },
+        {
+          "subject": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+          "body": "Safety and capability aren’t a trade-off. NVIDIA founder and CEO Jensen Huang...",
+          "timestamp": "2026-12-03T05:31:02",
+          "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+          "extras": {
+            "data_origin": "NVIDIA News"
+          }
+        },
         {
           "subject": "OpenAI and AWS expand partnership at re:Invent",
           "body": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
@@ -49,14 +130,54 @@
           "extras": {
             "data_origin": "OpenAI News"
           }
+        }
+      ]
+    },
+    "papers": {
+      "count": 4,
+      "items": [
+        {
+          "subject": "Praxis-1: From Video Pretraining to Robot Control",
+          "body": "Praxis-1 is a visuomotor policy built on a 27B-parameter mixture-of-experts video foundation model. A small action expert reads the video backbone while both denoise the next chunk of video and actions, so the actions are conditioned on the future the model imagines. To locate the remaining error, we compare actions read off the true future with actions read off the imagined one on held-out DROID windows. The error is about five times larger with the imagined future, so most of it comes from predicting the future, not from turning it into actions, which points to better video prediction as the source of the next gains. Fine-tunes from later checkpoints of one mid-training run tend to score higher in closed-loop simulation, on a robot seen in mid-training and on one never seen. For the DROID and YAM checkpoints, two joint denoising steps are enough for real-time control on a single GPU. Fine-tuned on DROID, Praxis-1 is the top world action model and the top open-source robot foundation model on NVIDIA's RoboLab-120 leaderboard at the time we published the weights, and it adapts to new robots with a short fine-tune. We release four checkpoints and the code to run, serve, simulate and fine-tune them under the Apache 2.0 license.",
+          "timestamp": "2026-12-02T18:59:18",
+          "url": "https://arxiv.org/abs/2612.04352v1",
+          "extras": {
+            "data_origin": "arXiv",
+            "authors": "Aarush Gupta, Anastasis Germanidis, Andy Chen, Anton Pankratov, Áron Filkey, Baptiste Bellot-Gurlet, Cindy Wang, Cole Garry, Daniel Mendelevitch, Ethan Rosenthal, Georgy Savva, Hui Zhang, Jill Couser, Jimei Yang, Kyra Mozley, Lucas Kabela, Omar El Khalifi, Oscar Fossey, Pablo Pernías, Pedro Gengo, Piero Esposito, Rik Heijdens, Tarek Ayed, Thomas Rossi, Wei Zhang, Yassine Tahi, Ziyi Tang",
+            "updated": "2026-12-02T18:59:18"
+          }
         },
         {
-          "subject": "OpenAI asked me to assess GPT-2 before its release. The stakes are even higher now",
-          "body": "There are limits to technological genius.",
-          "timestamp": "2026-11-26T04:00:02",
-          "url": "https://fortune.com/2026/11/24/sarah-kreps-openai-anthropic-drones-political-consequences/",
+          "subject": "Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning",
+          "body": "In this work, we investigate training strategies for improved Whisper adaptation for Greek dialects under low-resource constraints. We propose a unified framework that integrates three pillars: data augmentation with an adjacent donor language, multitask learning (joint speech recognition and translation), and a staged curriculum. Our curriculum is implemented as a progressive training pipeline, beginning with cross-lingual translation and donor-language supervision, gradually transitioning to dialect-specific ASR. Empirical results across three distinct low-resource settings (Cypriot, Cretan, and Messenian) demonstrate that our method consistently outperforms conventional fine-tuning across various model scales. Furthermore, detailed ablations validate our design choices, confirming that the synergy between curriculum learning and multitask supervision is essential for effective adaptation.",
+          "timestamp": "2026-12-02T14:55:08",
+          "url": "https://arxiv.org/abs/2612.03953v1",
           "extras": {
-            "data_origin": "Fortune"
+            "data_origin": "arXiv",
+            "authors": "Antigoni Klimi, Dimitrios Damianos, Stavros Bompolas, Vivian Stamou, Stella Markantonatou, Vassilis Katsouros, Georgios Paraskevopoulos",
+            "updated": "2026-12-02T14:55:08"
+          }
+        },
+        {
+          "subject": "An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs",
+          "body": "When a large language model (LLM) with web search answers a question, it usually does not search for what the user wrote: it decides whether to search, writes its own queries (derived queries), and synthesizes an answer from the sources it selects, a process known as query fan-out. We propose an approach for the external audit of query fan-out through providers' public APIs, organized around seven principles: literalness, observability as data, noise floor, self-comparison, calibration, pre-commitment, and traceability. We apply it to GPT-5.6 Luna, Claude Sonnet 5.5, Gemini 3.6 Flash, and DeepSeek V4 Flash in a paired design: 12 topics from Google's 2025 Year in Search for Brazil, prompts in Brazilian Portuguese and English, simulated user origin in Brazil and the United States, and five identical executions per combination (960 API calls). Only 9% of 2,015 derived queries match the literal query, and none do in OpenAI's system; only 13% reappear verbatim across identical executions, and the decision to search flips in 18 of 192 combinations. Each system draws on its own repertoire of sources, including the provider's own video platform in Google's case (11% of sources) and Chinese domains, mostly state media, in DeepSeek's (11%). Prompt language shifts queries and sources far more than user origin does. The origin hypothesis, tested by a rule fixed before collection, remained inconclusive because the negative control reacted. The APIs expose between 3 and 9 of 13 dimensions of the process, and no provider exposes or documents how sources are selected. The full application cost US$22.61 and required no agreement with the providers. We document the design for re-application and propose the fields an API would need to return to make query fan-out auditable from the outside.",
+          "timestamp": "2026-12-02T12:04:56",
+          "url": "https://arxiv.org/abs/2612.03698v1",
+          "extras": {
+            "data_origin": "arXiv",
+            "authors": "Kizzy Terra, Diogo Cortiz",
+            "updated": "2026-12-02T12:04:56"
+          }
+        },
+        {
+          "subject": "SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation",
+          "body": "Generalist vision-language-action(VLA) policies can generate task-level plans, but dexterous manipulation requires adapting ongoing actions to changing contact conditions while preserving task intent. We present SageVLA-D0, an asynchronous dual-system framework that, to our knowledge, is the first VLA framework to couple a generalist task-level planner with a dedicated high-frequency interaction expert pretrained on paired end-effector pose-wrench data. We adopt a two-stage pretraining paradigm: System 1 learns coordinated arm-hand planning from human and robot trajectories with vision-language data, followed by pose-wrench pretraining of System 0 with System 1 frozen. System 0 learns to predict future end-effector poses from pose-wrench histories, with future wrench prediction as auxiliary supervision. Hybrid guidance, combining cached vision-language context and System 1's predicted arm trajectory, is shared across pretraining and deployment. At deployment, System 1 plans at 10Hz, while System 0 refines arm motion at 40Hz using fresh physical feedback without repeated VLM inference. We further develop a reusable agentic skill that enables GPT to profile VLA inference, optimize code, and validate numerical equivalence and GPU latency. On an NVIDIA RTX 5090, it achieves 4.29x and 5.6x single-module inference speedups for System 1 and System 0. In simulation, standalone System 1 achieves 66.18% on DexJoCo, leading evaluated policies without tactile input, 53.79% on the 19-task DexVerse benchmark, leading compared methods, and 33.6% stable success on Bench2Dex. Across 6 real-world contact-rich dexterous manipulation tasks, the complete SageVLA-D0 system achieves 85.7% mean success, exceeding System 1 alone by 40.0%, $π_{0.5}$ by 32.38%, and ForceVLA by 52.38%.",
+          "timestamp": "2026-12-01T17:56:47",
+          "url": "https://arxiv.org/abs/2612.02556v1",
+          "extras": {
+            "data_origin": "arXiv",
+            "authors": "Yangkun Zhu, Yifan Zhu, Chengyu Lin, Jiaqi Quan, Zilong Xie, Wensi Huang, Yang Li, Minghao Liu, Jinda Du, Xingyu Ji, Yao Mu, Tutian Tang, Haoxiang Ma, Junhao Cai, Dong Wei, Jianwei Niu, Xiaoxu Xu, Yuan Xie, Fengming Shi, Wenqiang Xu, Xueyue Zhu, Yifu Yuan, Ce Hao, Jinhui Ye, Shiquan Wang, Cewu Lu, Qiaojun Yu, Weinan Zhang",
+            "updated": "2026-12-01T17:56:47"
           }
         }
       ]
@@ -66,5 +187,5 @@
       "items": []
     }
   },
-  "summary": "**Key Developments and Insight:**\n\n* **OpenAI and AWS Partnership Expansion:** OpenAI and AWS are expanding their partnership to help enterprises strengthen their cyber defenses and bring AI into production. This strategic alliance indicates a growing demand for AI-driven solutions and OpenAI's increasing efforts to make AI more accessible to enterprises.\n* **Launch of AdLab AI and VideoGen ChatGPT Plugin:** AdLab AI, a new product from an unknown entity launched on Product Hunt, utilizes Claude or ChatGPT for ad tracking. Similarly, the VideoGen ChatGPT Plugin allows users to generate and edit videos within ChatGPT. These launches highlight the growing interest in AI-powered tools for creative and marketing purposes.\n* **Netomi Unlocks Agentic Web for Enterprises:** Netomi's Agentic Digital Experience Studio utilizes OpenAI's frontier intelligence to shape a brand's digital world. This development indicates OpenAI's expanding influence in the enterprise sector and its potential to revolutionize digital experiences.\n* **AI Safety Standards and Control:** OpenAI has proposed starting points for shared AI safety standards to ensure humans remain in control as AI becomes more capable. This emphasizes the growing focus on AI ethics and the industry's efforts to mitigate potential risks.\n* **Reflections on AI Consequences:** A published article by Fortune highlights the importance of assessing AI risks and consequences before release, such as the impact of GPT-2. This serves as a reminder of the need for careful consideration and collaboration when developing and deploying AI technologies."
+  "summary": "Based on the provided data, here are 4-6 key developments with insight and 1 trend:\n\n**Key Developments:**\n\n* **Product Launches:** Several AI-related products have been launched, including Athletedata MCP, a platform that integrates multiple apps and data sources for athletic performance tracking; AdLab AI, a plugin that allows users to create and track advertisements; and VideoGen, a plugin that enables users to generate and edit videos in ChatGPT.\n* **Expanded Partnerships:** OpenAI and Salesforce have expanded their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and Dots. OpenAI and AWS have also expanded their partnership to help enterprises strengthen cyber defenses and bring AI into production.\n* **Joint Statement on Post-Quantum Cryptography:** Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have signed a joint statement promoting the faster adoption of NIST's post-quantum cryptography standards.\n* **Customer Stories:** GoDaddy has shared a customer success story using OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.\n* **Research Papers:** Several research papers have been published on topics such as query fan-out auditing, high-frequency interaction-aware dexterous manipulation, and adapting large language models to low-resource settings.\n* **OpenAI Safety Standards:** OpenAI has proposed a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.\n\n**Trend:**\n\n* **Growing Adoption of AI in Business:** The trend of AI adoption in business continues to grow, with companies like OpenAI and AWS expanding their partnerships to bring AI into production and help enterprises strengthen cyber defenses. This trend is driven by the increasing demand for AI solutions that can improve efficiency, productivity, and security in various industries."
 }
