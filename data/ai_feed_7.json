@@ -1,10 +1,28 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-07T10:53:22.663Z",
+  "timestamp": "2026-12-08T12:44:05.380Z",
   "categories": {
     "news": {
-      "count": 21,
+      "count": 19,
       "items": [
+        {
+          "subject": "Product Hunt Launch: Xtensio for Claude and ChatGPT",
+          "body": "AI researches, writes, designs. Team edits.",
+          "timestamp": "2026-12-07T08:34:02",
+          "url": "https://www.producthunt.com/products/xtensio",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Motn 2.0",
+          "body": "Make video ads in Claude & ChatGPT, edit them on a canvas",
+          "timestamp": "2026-12-07T08:34:02",
+          "url": "https://www.producthunt.com/products/motn-ai",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
         {
           "subject": "Product Hunt Launch: Dots for ChatGPT Plus",
           "body": "Your always-on AI agent now available on ChatGPT Plus",
@@ -87,19 +105,19 @@
           }
         },
         {
-          "subject": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-          "body": "In just one year, the U. S. Department of Energy (DOE)’s Genesis Mission...",
+          "subject": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+          "body": "Safety and capability aren’t a trade-off. NVIDIA founder and CEO Jensen Huang...",
           "timestamp": "2026-12-03T05:31:02",
-          "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+          "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
           "extras": {
             "data_origin": "NVIDIA News"
           }
         },
         {
-          "subject": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
-          "body": "Safety and capability aren’t a trade-off. NVIDIA founder and CEO Jensen Huang...",
+          "subject": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+          "body": "In just one year, the U. S. Department of Energy (DOE)’s Genesis Mission...",
           "timestamp": "2026-12-03T05:31:02",
-          "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+          "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
           "extras": {
             "data_origin": "NVIDIA News"
           }
@@ -157,48 +175,34 @@
           "extras": {
             "data_origin": "OpenAI News"
           }
-        },
-        {
-          "subject": "Product Hunt Launch: VideoGen ChatGPT Plugin",
-          "body": "Generate and edit videos in ChatGPT; ChatGPT video generator",
-          "timestamp": "2026-12-01T08:54:02",
-          "url": "https://www.producthunt.com/products/videogen",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: AdLab AI",
-          "body": "The ad tracker you run from Claude or ChatGPT",
-          "timestamp": "2026-12-01T08:54:02",
-          "url": "https://www.producthunt.com/products/adlab-ai",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Netomi unlocks the agentic web for the enterprise",
-          "body": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-          "timestamp": "2026-12-01T04:00:01",
-          "url": "https://openai.com/business/customer-stories/netomi-2026",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "People must remain in control of the future",
-          "body": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-          "timestamp": "2026-12-01T04:00:01",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
         }
       ]
     },
     "papers": {
-      "count": 10,
+      "count": 12,
       "items": [
+        {
+          "subject": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+          "body": "The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is the use of artificial intelligence for sentiment analysis, an increasingly popular empirical approach to understanding people's emotions, attitudes, and opinions. In this study, we conduct an exploratory assessment of the sentiment inference capabilities of several leading large language models: ChatGPT, DeepSeek, Llama, Gemini, and Claude. Specifically, we analyze 195 political posts in the social media platform X related to the U.S. elections to compare model performance in sentiment classification tasks, benchmarking their judgments against human-coded ground truth. Results of the study reveal that the LLM majority decision of all LLMs outperformed individual models with an accuracy of 0.831 and Cohen's Kappa of 0.662, compared to individual models, with Claude achieving the highest individual performance (accuracy 0.826, F1-score 0.823). Strong interrater agreement was observed among LLMs (Krippendorff's Alpha 0.739), though alignment with human ground truth was lower (Alpha 0.660), with discrepancies often due to sarcasm and multimedia misinterpretation. Overall, the study contributes to current applications of artificial intelligence in the analysis of textual and visual data, suggesting that large language models can serve as reliable tools for automated sentiment classification when benchmarked against human coding, especially when their combined inference power is computed, as the collective judgment of LLMs outperform those of individual models.",
+          "timestamp": "2026-12-04T17:40:19",
+          "url": "https://arxiv.org/abs/2612.07862v1",
+          "extras": {
+            "data_origin": "arXiv",
+            "authors": "José-María Gutiérrez-Martínez, Luis de-Marcos, Manuel Goyanes",
+            "updated": "2026-12-04T17:40:19"
+          }
+        },
+        {
+          "subject": "Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences",
+          "body": "Developments in GenAI systems like ChatGPT have opened up new possibilities for supporting language education, including the automated generation of illustrative example sentences for learners. One promising application is the generation of dictionary-style examples, but it remains unclear to what extent ChatGPT-generated English sentences can be considered good dictionary examples, or how such illustrative examples can be effectively evaluated. This study presents an improved evaluation framework and a corresponding prototype, extending established criteria for good dictionary examples (Kilgarriff et al., 2008). Designed to assess the linguistic and pedagogical quality of illustrative example sentences, the framework enables systematic comparison between ChatGPT outputs generated via zero-shot prompting and human-curated examples from three authoritative English learner's Dictionaries (ELDs). The proposed framework is multi-dimensional, incorporating key parameters such as completeness, salience, intelligibility, informativeness, typicality, diversity, complexity, and sensitivity. These dimensions align with both lexicographic standards and pedagogical priorities, offering an innovative model for evaluating example sentence quality in language education. Findings reveal that while ELD examples generally demonstrate high standards, they do not consistently represent optimal performance across all dimensions. ChatGPT-generated examples, when assessed using the framework, show promising potential for scalable, quality-controlled use of dictionary example sentences. The prototype operationalise these insights, supporting principled selection and refinement of GenAI outputs for learn-facing applications.\n  Keywords: ChatGPT; learner's dictionary; illustrative examples; GDEX; AI-assisted language learning; GDEEF",
+          "timestamp": "2026-12-04T06:12:49",
+          "url": "https://arxiv.org/abs/2612.06930v1",
+          "extras": {
+            "data_origin": "arXiv",
+            "authors": "Jing Lyu, Xiqin Liu, and Reka R. Jablonkai",
+            "updated": "2026-12-04T06:12:49"
+          }
+        },
         {
           "subject": "QAPT: Question-Aware Path Tracing for Vision-Language Models",
           "body": "Vision-language models (VLMs) are widely applied and evaluated on rendered images inside embodied-AI or agentic loops, where they serve as a reward or critic model. Recently, physically based path tracing (PT) is increasingly adopted in such pipelines for higher-fidelity rendering, but at considerable sampling cost, especially for difficult light transports. We observe that a visually satisfying full rendering is not always necessary for a VLM to answer the question, and not all pixels and samples contribute equally to the answer accuracy. We propose QAPT, a question-aware PT pipeline that allocates samples with emphasis on the regions and path components that are most relevant to the question. We first introduce a relevance module that predicts the significance of each pixel and path component to the question, and a budget module that predicts the sampling budget. We allocate the samples according to the question relevance. After that, our renderings allow for a fine-tuned sample-aware VLM that ignores regions without useful samples to answer the question more efficiently and accurately. In evaluations on our controlled synthetic VQA dataset, QAPT achieves higher VLM accuracy than rendering and VLM acceleration baselines, using only 0.8 samples per pixel per frame on average. QAPT enables PT with VLM in the loop at an interactive frame rate ($\\sim$10 frames per second) on an NVIDIA RTX 4090 GPU, with $\\sim$+20/54 p.p. success rates and $\\sim$1.6-2.8$\\times$ end-to-end speedup, compared to other rendering baselines in two agentic scenarios.",
@@ -316,5 +320,5 @@
       "items": []
     }
   },
-  "summary": "**Summary of Key Developments**\n\n• **Product Hunt Launches**: Several new AI-powered products have been launched on Product Hunt, including Dots for ChatGPT Plus, Pictory, Ripply Notes, siliXon, and athletedata MCP, among others. These products aim to make AI more accessible and user-friendly.\n\n• **NVIDIA's Advances in Quantum Computing**: NVIDIA has made significant breakthroughs in quantum computing, with experts suggesting that accelerated computing can help close the gap between today's quantum processors and the more powerful machines needed for large-scale simulations.\n\n• **OpenAI's Expansion of Partnership with Salesforce**: OpenAI and Salesforce have expanded their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and Dots through the updated plugin.\n\n• **Joint Statement on Transition to Post-Quantum Cryptography**: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have joined forces to back the US call for faster adoption of NIST's post-quantum cryptography standards.\n\n• **Research Advancements in AI**: Several research papers have been published on AI-related topics, including scaling neural network verification with distributed αβ-CROWN, resume optimization with large language models, and SpeedForce, a highly efficient neural network interatomic potential for molecular dynamics.\n\n**Trend: Increased Focus on AI Safety and Governance**\n\nThe recent developments suggest a growing focus on AI safety and governance, with experts emphasizing the need for shared AI safety standards to ensure people remain in control as AI becomes more capable. This trend is reflected in the joint statement on transition to post-quantum cryptography and the proposal for shared AI safety standards by OpenAI."
+  "summary": "**Key Developments:**\n\n* Several new AI-powered tools were launched on Product Hunt, including Xtensio for ChatGPT and Claude, Motn 2.0 for creating video ads in Claude and ChatGPT, Dots for ChatGPT Plus, Pictory for creating complete videos in various AI systems, and Ripply Notes for sticky notes in ChatGPT, Claude, and Gemini chats.\n* NVIDIA researchers announced breakthroughs in quantum computing, with advances in error-correction, super-intelligence, and simulation.\n* OpenAI expanded its partnership with Salesforce, making sales, marketing, and revenue operations workflows available in ChatGPT and Dots.\n* Researchers published several papers on various AI topics, including sentiment analysis, dictionary examples, question-aware path tracing, resume optimization, and high-frequency interaction-aware dexterous manipulation.\n* The demand for frontier intelligence, including large language models, is growing across various industries.\n\n**Trend:**\nThe trend is towards the increasing adoption of AI-powered tools and technologies, with a focus on improving efficiency, productivity, and user experience. This is reflected in the launch of new tools and services, such as Xtensio and Motn 2.0, and the expansion of partnerships between tech companies like OpenAI and Salesforce. Additionally, researchers are making significant progress in various AI areas, including natural language processing, computer vision, and robotics."
 }
