@@ -1,10 +1,37 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-08T12:44:05.380Z",
+  "timestamp": "2026-12-09T14:06:54.277Z",
   "categories": {
     "news": {
-      "count": 19,
+      "count": 21,
       "items": [
+        {
+          "subject": "AWS: Build a governed generative AI inference solution on Amazon Bedrock",
+          "body": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.",
+          "timestamp": "2026-12-08T04:00:02",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+          "extras": {
+            "data_origin": "AWS AI News"
+          }
+        },
+        {
+          "subject": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+          "body": "Researchers are best equipped to solve the problems that have long stumped...",
+          "timestamp": "2026-12-08T04:00:02",
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+          "extras": {
+            "data_origin": "NVIDIA News"
+          }
+        },
+        {
+          "subject": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+          "body": "In many ways, the new industrial revolution underway can seem like something...",
+          "timestamp": "2026-12-08T04:00:02",
+          "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+          "extras": {
+            "data_origin": "NVIDIA News"
+          }
+        },
         {
           "subject": "Product Hunt Launch: Xtensio for Claude and ChatGPT",
           "body": "AI researches, writes, designs. Team edits.",
@@ -51,6 +78,15 @@
           }
         },
         {
+          "subject": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+          "body": "The grid is built for rush hour. Traditional data centers work like...",
+          "timestamp": "2026-12-04T04:00:02",
+          "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+          "extras": {
+            "data_origin": "NVIDIA News"
+          }
+        },
+        {
           "subject": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
           "body": "At a time when the world is expected to face a shortage...",
           "timestamp": "2026-12-04T04:00:02",
@@ -64,15 +100,6 @@
           "body": "Accelerated computing is helping close the gap between today’s quantum processors and...",
           "timestamp": "2026-12-04T04:00:02",
           "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-          "extras": {
-            "data_origin": "NVIDIA News"
-          }
-        },
-        {
-          "subject": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-          "body": "The grid is built for rush hour. Traditional data centers work like...",
-          "timestamp": "2026-12-04T04:00:02",
-          "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
           "extras": {
             "data_origin": "NVIDIA News"
           }
@@ -102,6 +129,15 @@
           "url": "https://www.producthunt.com/products/athletedata-mcp",
           "extras": {
             "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "The demand for frontier intelligence",
+          "body": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+          "timestamp": "2026-12-03T05:31:02",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "extras": {
+            "data_origin": "OpenAI News"
           }
         },
         {
@@ -157,161 +193,6 @@
           "extras": {
             "data_origin": "OpenAI News"
           }
-        },
-        {
-          "subject": "The demand for frontier intelligence",
-          "body": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-          "timestamp": "2026-12-03T05:31:02",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "OpenAI and AWS expand partnership at re:Invent",
-          "body": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-          "timestamp": "2026-12-02T04:00:01",
-          "url": "https://openai.com/index/openai-aws-reinvent-2026",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        }
-      ]
-    },
-    "papers": {
-      "count": 12,
-      "items": [
-        {
-          "subject": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
-          "body": "The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is the use of artificial intelligence for sentiment analysis, an increasingly popular empirical approach to understanding people's emotions, attitudes, and opinions. In this study, we conduct an exploratory assessment of the sentiment inference capabilities of several leading large language models: ChatGPT, DeepSeek, Llama, Gemini, and Claude. Specifically, we analyze 195 political posts in the social media platform X related to the U.S. elections to compare model performance in sentiment classification tasks, benchmarking their judgments against human-coded ground truth. Results of the study reveal that the LLM majority decision of all LLMs outperformed individual models with an accuracy of 0.831 and Cohen's Kappa of 0.662, compared to individual models, with Claude achieving the highest individual performance (accuracy 0.826, F1-score 0.823). Strong interrater agreement was observed among LLMs (Krippendorff's Alpha 0.739), though alignment with human ground truth was lower (Alpha 0.660), with discrepancies often due to sarcasm and multimedia misinterpretation. Overall, the study contributes to current applications of artificial intelligence in the analysis of textual and visual data, suggesting that large language models can serve as reliable tools for automated sentiment classification when benchmarked against human coding, especially when their combined inference power is computed, as the collective judgment of LLMs outperform those of individual models.",
-          "timestamp": "2026-12-04T17:40:19",
-          "url": "https://arxiv.org/abs/2612.07862v1",
-          "extras": {
-            "data_origin": "arXiv",
-            "authors": "José-María Gutiérrez-Martínez, Luis de-Marcos, Manuel Goyanes",
-            "updated": "2026-12-04T17:40:19"
-          }
-        },
-        {
-          "subject": "Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences",
-          "body": "Developments in GenAI systems like ChatGPT have opened up new possibilities for supporting language education, including the automated generation of illustrative example sentences for learners. One promising application is the generation of dictionary-style examples, but it remains unclear to what extent ChatGPT-generated English sentences can be considered good dictionary examples, or how such illustrative examples can be effectively evaluated. This study presents an improved evaluation framework and a corresponding prototype, extending established criteria for good dictionary examples (Kilgarriff et al., 2008). Designed to assess the linguistic and pedagogical quality of illustrative example sentences, the framework enables systematic comparison between ChatGPT outputs generated via zero-shot prompting and human-curated examples from three authoritative English learner's Dictionaries (ELDs). The proposed framework is multi-dimensional, incorporating key parameters such as completeness, salience, intelligibility, informativeness, typicality, diversity, complexity, and sensitivity. These dimensions align with both lexicographic standards and pedagogical priorities, offering an innovative model for evaluating example sentence quality in language education. Findings reveal that while ELD examples generally demonstrate high standards, they do not consistently represent optimal performance across all dimensions. ChatGPT-generated examples, when assessed using the framework, show promising potential for scalable, quality-controlled use of dictionary example sentences. The prototype operationalise these insights, supporting principled selection and refinement of GenAI outputs for learn-facing applications.\n  Keywords: ChatGPT; learner's dictionary; illustrative examples; GDEX; AI-assisted language learning; GDEEF",
-          "timestamp": "2026-12-04T06:12:49",
-          "url": "https://arxiv.org/abs/2612.06930v1",
-          "extras": {
-            "data_origin": "arXiv",
-            "authors": "Jing Lyu, Xiqin Liu, and Reka R. Jablonkai",
-            "updated": "2026-12-04T06:12:49"
-          }
-        },
-        {
-          "subject": "QAPT: Question-Aware Path Tracing for Vision-Language Models",
-          "body": "Vision-language models (VLMs) are widely applied and evaluated on rendered images inside embodied-AI or agentic loops, where they serve as a reward or critic model. Recently, physically based path tracing (PT) is increasingly adopted in such pipelines for higher-fidelity rendering, but at considerable sampling cost, especially for difficult light transports. We observe that a visually satisfying full rendering is not always necessary for a VLM to answer the question, and not all pixels and samples contribute equally to the answer accuracy. We propose QAPT, a question-aware PT pipeline that allocates samples with emphasis on the regions and path components that are most relevant to the question. We first introduce a relevance module that predicts the significance of each pixel and path component to the question, and a budget module that predicts the sampling budget. We allocate the samples according to the question relevance. After that, our renderings allow for a fine-tuned sample-aware VLM that ignores regions without useful samples to answer the question more efficiently and accurately. In evaluations on our controlled synthetic VQA dataset, QAPT achieves higher VLM accuracy than rendering and VLM acceleration baselines, using only 0.8 samples per pixel per frame on average. QAPT enables PT with VLM in the loop at an interactive frame rate ($\\sim$10 frames per second) on an NVIDIA RTX 4090 GPU, with $\\sim$+20/54 p.p. success rates and $\\sim$1.6-2.8$\\times$ end-to-end speedup, compared to other rendering baselines in two agentic scenarios.",
-          "timestamp": "2026-12-03T18:36:23",
-          "url": "https://arxiv.org/abs/2612.06237v1",
-          "extras": {
-            "data_origin": "arXiv",
-            "authors": "Jiahui Fan, Matthias Nießner",
-            "updated": "2026-12-03T18:36:23"
-          }
-        },
-        {
-          "subject": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
-          "body": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions during training leaves less room for real speech in each sequence. We introduce Mask-Driven Speech Multi-Token Prediction (MSMTP), which replaces contiguous spans of speech tokens with masks at their original positions. The decoder learns to predict the next real token even where part of its acoustic history is missing. At inference, its native output head predicts up to K+1 tokens from the final real position and K appended masks. The decoder commits those predictions directly and removes the masks from its cache. On VocalNet-8B, four epochs took 116 GPU-hours for MSMTP, 161 for the TiDAR speech adaptation and 467 for the YLKF adaptation (seed 2026). On SEED-TTS English and Chinese, generating up to three speech tokens per forward pass (K=2) accelerated waveform synthesis by 1.34-1.77x over matched autoregressive baselines on an NVIDIA H800. English word and Chinese character error rates rose by 0.25 and 0.10 percentage points on CosyVoice 2, respectively, and by 1.23 and 1.38 points on CosyVoice 3. Mean naturalness scores from five listeners ranged from 4.40 to 4.95 out of five at this setting. MSMTP thus combines lower training cost with faster speech generation in a single model, without a separate draft model or verification stage.",
-          "timestamp": "2026-12-03T18:12:36",
-          "url": "https://arxiv.org/abs/2612.06192v1",
-          "extras": {
-            "data_origin": "arXiv",
-            "authors": "Haoning Xu, Zhaoqing Li, Shuang Liu, Huimeng Wang, Youjun Chen, Wenqian Cui, Jiajun Deng, Tianzi Wang, Wang Geng, Xiang Wen, Xunying Liu",
-            "updated": "2026-12-03T18:12:36"
-          }
-        },
-        {
-          "subject": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
-          "body": "Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, LiteLLM, Ollama, and vLLM on a server equipped with four NVIDIA H100 GPUs. We characterize the platform through four representative workload families: academic question answering, agentic programming, retrieval-augmented generation (RAG), and multimodal image understanding, complemented by a concurrent inference benchmark.\n  On 1,500 MMLU requests across five models, Nemotron achieves 92.7\\% end-to-end task success, while GPT-OSS-20B achieves 91.3% with a median latency of 0.62 seconds. Direct GPT-OSS-20B generation passes 92.1% of HumanEval tasks, outperforming the evaluated Codex configurations while requiring substantially less runtime and fewer reported tokens in the first Codex run. RAG improves task success from 93.9% to 99.0% on knowledge-covered SciQ questions and from 14.6% to 53.1% on recent institutional-document questions under provisional AI-assisted grading. Both evaluated multimodal models correctly answer all 360 controlled synthetic visual questions and appropriately abstain when visual evidence is unavailable and abstention is permitted. A local vLLM benchmark demonstrates a 16.8-fold increase in output-token throughput across concurrency limits of 1--64, accompanied by increased first-token latency. This backend-only test excludes gateway overhead.\n  These results characterize the capabilities and limitations of shared university AI infrastructure and highlight workload-dependent trade-offs among correctness, response coverage, retrieval effectiveness, and inference efficiency. The study provides an empirical foundation for institutional AI service deployment and future capacity planning.",
-          "timestamp": "2026-12-03T17:39:34",
-          "url": "https://arxiv.org/abs/2612.06141v1",
-          "extras": {
-            "data_origin": "arXiv",
-            "authors": "Nathan Elger, Jun Zhou, Ben Torkian, Adam Frederiksen, Myk Milligan, Bob Doran, David Reddy, Beth Woods, Harry Jenkins, Chris Drake, Austin Blackwell, Paul Sagona",
-            "updated": "2026-12-03T17:39:34"
-          }
-        },
-        {
-          "subject": "Scaling Neural Network Verification with Distributed $αβ$-CROWN",
-          "body": "Neural network verification provides formal guarantees on model behavior, yet hard verification problems still take hours to days because state-of-the-art verifiers cannot make effective use of the many GPUs available today. The core components in neural network verifiers, including bound propagation and branch-and-bound, are challenging for scaling: bound propagation produces linear bounds far larger than the network itself, and branch-and-bound explores a search tree that is unpredictable and revealed only at runtime. We present Distributed $αβ$-CROWN, which parallelizes bound propagation across GPUs by bounding objectives, keeps the memory of $α$-CROWN's slope optimization bounded across its dependent bound passes, and scales branch-and-bound with a global search frontier that decouples the order of domains from their data. On 32 NVIDIA B200 GPUs, Distributed $αβ$-CROWN certifies Lyapunov neural controllers about $30\\times$ faster, reducing verification time from up to two days to 90 minutes, and accelerates CROWN bound computation on VGGNet by about $27\\times$. With eight GPUs, parallel $α$-CROWN certifies five new VGGNet robustness properties on which $α$-CROWN runs out of memory on one GPU. On 24 L40S GPUs, parallel CROWN accelerates bound computation on a 450M-parameter vision-language-action model by $20\\times$, certifying that the actions of SmolVLA stay within $2\\times10^{-3}$ of their nominal values under $\\ell_\\infty$ perturbations of radius $10^{-4}$ to the robot state.",
-          "timestamp": "2026-12-03T16:57:15",
-          "url": "https://arxiv.org/abs/2612.06067v1",
-          "extras": {
-            "data_origin": "arXiv",
-            "authors": "Lei Huang, Yifei Li, Xuanle Li, Raghav Chandrasekar, Robert Bates, Xiangru Zhong, Linshu Yang, Ketan Bhardwaj, Huan Zhang",
-            "updated": "2026-12-03T16:57:15"
-          }
-        },
-        {
-          "subject": "Resume optimization with large language models disrupts candidate rankings in recruitment",
-          "body": "Job applicants can now use generative AI to tailor their resumes to any posting, while employers increasingly screen applicants with automated similarity scores. If many applicants optimize for the same posting, what remains of the information that sets them apart? Earlier work has studied aggregate hiring outcomes, fairness under strategic AI use, and hallucinated content in rewritten resumes, but not how rewriting changes who ranks at the top, or how much of that change comes from content the original resume does not support. Using real resumes and job postings that predate ChatGPT, we simulate ten successive rewriting steps by three open-weight language models, under four prompting strategies, for eight occupations, with resume-job similarity as a proxy for algorithmic screening. Rewriting makes each resume look like a better match to its posting, makes competing resumes more alike, and, after a single step, replaces more than half of the five top-ranked candidates in a pool of 20. Checking every rewritten sentence against the original resume flags 37 to 74 percent as unsupported. Replacing or removing this content undoes nearly all of the apparent gain in match and the similarity among applicants, yet more than a third of the original top five are still displaced. Verifying what resumes say is therefore not enough to preserve similarity-based rankings, with implications for how algorithmic hiring is audited and governed as AI-assisted applications become widespread.",
-          "timestamp": "2026-12-03T15:38:57",
-          "url": "https://arxiv.org/abs/2612.05930v2",
-          "extras": {
-            "data_origin": "arXiv",
-            "authors": "Marzio Di Vece, Fosca Giannotti, Dino Pedreschi, Luca Pappalardo",
-            "updated": "2026-12-04T09:55:46"
-          }
-        },
-        {
-          "subject": "SpeedForce: Hardware-Aligned Message Passing for Neural Network Interatomic Potentials",
-          "body": "We introduce SpeedForce, a highly efficient neural network interatomic potential (NNIP) for molecular dynamics that is up to $72.7\\times$ faster at calculating energies and atomic forces than leading NNIPs, with comparable or better accuracy. Molecular dynamics is widely used in chemistry, materials science, and biophysics. Its repeated evaluation of energies and forces makes per-evaluation cost critical. In NNIPs, this cost is dominated by message passing, which often generates large intermediate per-edge tensors. Writing and rereading these tensors in global memory for aggregation can create a major memory bottleneck. SpeedForce addresses this bottleneck by reducing global memory traffic during message passing and differentiation. Its message-passing block performs dense feature projections once per atom, requiring only simple pairwise operations per message. Messages can then be accumulated directly in on-chip registers, avoiding intermediate message storage in global memory. On a single NVIDIA H100 GPU, SpeedForce achieves up to two orders of magnitude speedup and is able to handle a 412,776-atom system, $8.8\\times$ the largest system supported by any baseline. With only 0.94M parameters, it matches or outperforms the best baselines in energy and force prediction across the evaluated Defective Bilayer Graphene, Formate Decomposition, and Zeolite datasets. Together, these improvements enable molecular dynamics simulations at previously impractical system sizes and timescales.",
-          "timestamp": "2026-12-03T00:36:58",
-          "url": "https://arxiv.org/abs/2612.04770v1",
-          "extras": {
-            "data_origin": "arXiv",
-            "authors": "Matthew Raffel, Alex Mote, Aaron Goyal, Lizhong Chen",
-            "updated": "2026-12-03T00:36:58"
-          }
-        },
-        {
-          "subject": "Praxis-1: From Video Pretraining to Robot Control",
-          "body": "Praxis-1 is a visuomotor policy built on a 27B-parameter mixture-of-experts video foundation model. A small action expert reads the video backbone while both denoise the next chunk of video and actions, so the actions are conditioned on the future the model imagines. To locate the remaining error, we compare actions read off the true future with actions read off the imagined one on held-out DROID windows. The error is about five times larger with the imagined future, so most of it comes from predicting the future, not from turning it into actions, which points to better video prediction as the source of the next gains. Fine-tunes from later checkpoints of one mid-training run tend to score higher in closed-loop simulation, on a robot seen in mid-training and on one never seen. For the DROID and YAM checkpoints, two joint denoising steps are enough for real-time control on a single GPU. Fine-tuned on DROID, Praxis-1 is the top world action model and the top open-source robot foundation model on NVIDIA's RoboLab-120 leaderboard at the time we published the weights, and it adapts to new robots with a short fine-tune. We release four checkpoints and the code to run, serve, simulate and fine-tune them under the Apache 2.0 license.",
-          "timestamp": "2026-12-02T18:59:18",
-          "url": "https://arxiv.org/abs/2612.04352v1",
-          "extras": {
-            "data_origin": "arXiv",
-            "authors": "Aarush Gupta, Anastasis Germanidis, Andy Chen, Anton Pankratov, Áron Filkey, Baptiste Bellot-Gurlet, Cindy Wang, Cole Garry, Daniel Mendelevitch, Ethan Rosenthal, Georgy Savva, Hui Zhang, Jill Couser, Jimei Yang, Kyra Mozley, Lucas Kabela, Omar El Khalifi, Oscar Fossey, Pablo Pernías, Pedro Gengo, Piero Esposito, Rik Heijdens, Tarek Ayed, Thomas Rossi, Wei Zhang, Yassine Tahi, Ziyi Tang",
-            "updated": "2026-12-02T18:59:18"
-          }
-        },
-        {
-          "subject": "Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning",
-          "body": "In this work, we investigate training strategies for improved Whisper adaptation for Greek dialects under low-resource constraints. We propose a unified framework that integrates three pillars: data augmentation with an adjacent donor language, multitask learning (joint speech recognition and translation), and a staged curriculum. Our curriculum is implemented as a progressive training pipeline, beginning with cross-lingual translation and donor-language supervision, gradually transitioning to dialect-specific ASR. Empirical results across three distinct low-resource settings (Cypriot, Cretan, and Messenian) demonstrate that our method consistently outperforms conventional fine-tuning across various model scales. Furthermore, detailed ablations validate our design choices, confirming that the synergy between curriculum learning and multitask supervision is essential for effective adaptation.",
-          "timestamp": "2026-12-02T14:55:08",
-          "url": "https://arxiv.org/abs/2612.03953v1",
-          "extras": {
-            "data_origin": "arXiv",
-            "authors": "Antigoni Klimi, Dimitrios Damianos, Stavros Bompolas, Vivian Stamou, Stella Markantonatou, Vassilis Katsouros, Georgios Paraskevopoulos",
-            "updated": "2026-12-02T14:55:08"
-          }
-        },
-        {
-          "subject": "An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs",
-          "body": "When a large language model (LLM) with web search answers a question, it usually does not search for what the user wrote: it decides whether to search, writes its own queries (derived queries), and synthesizes an answer from the sources it selects, a process known as query fan-out. We propose an approach for the external audit of query fan-out through providers' public APIs, organized around seven principles: literalness, observability as data, noise floor, self-comparison, calibration, pre-commitment, and traceability. We apply it to GPT-5.6 Luna, Claude Sonnet 5.5, Gemini 3.6 Flash, and DeepSeek V4 Flash in a paired design: 12 topics from Google's 2025 Year in Search for Brazil, prompts in Brazilian Portuguese and English, simulated user origin in Brazil and the United States, and five identical executions per combination (960 API calls). Only 9% of 2,015 derived queries match the literal query, and none do in OpenAI's system; only 13% reappear verbatim across identical executions, and the decision to search flips in 18 of 192 combinations. Each system draws on its own repertoire of sources, including the provider's own video platform in Google's case (11% of sources) and Chinese domains, mostly state media, in DeepSeek's (11%). Prompt language shifts queries and sources far more than user origin does. The origin hypothesis, tested by a rule fixed before collection, remained inconclusive because the negative control reacted. The APIs expose between 3 and 9 of 13 dimensions of the process, and no provider exposes or documents how sources are selected. The full application cost US$22.61 and required no agreement with the providers. We document the design for re-application and propose the fields an API would need to return to make query fan-out auditable from the outside.",
-          "timestamp": "2026-12-02T12:04:56",
-          "url": "https://arxiv.org/abs/2612.03698v1",
-          "extras": {
-            "data_origin": "arXiv",
-            "authors": "Kizzy Terra, Diogo Cortiz",
-            "updated": "2026-12-02T12:04:56"
-          }
-        },
-        {
-          "subject": "SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation",
-          "body": "Generalist vision-language-action(VLA) policies can generate task-level plans, but dexterous manipulation requires adapting ongoing actions to changing contact conditions while preserving task intent. We present SageVLA-D0, an asynchronous dual-system framework that, to our knowledge, is the first VLA framework to couple a generalist task-level planner with a dedicated high-frequency interaction expert pretrained on paired end-effector pose-wrench data. We adopt a two-stage pretraining paradigm: System 1 learns coordinated arm-hand planning from human and robot trajectories with vision-language data, followed by pose-wrench pretraining of System 0 with System 1 frozen. System 0 learns to predict future end-effector poses from pose-wrench histories, with future wrench prediction as auxiliary supervision. Hybrid guidance, combining cached vision-language context and System 1's predicted arm trajectory, is shared across pretraining and deployment. At deployment, System 1 plans at 10Hz, while System 0 refines arm motion at 40Hz using fresh physical feedback without repeated VLM inference. We further develop a reusable agentic skill that enables GPT to profile VLA inference, optimize code, and validate numerical equivalence and GPU latency. On an NVIDIA RTX 5090, it achieves 4.29x and 5.6x single-module inference speedups for System 1 and System 0. In simulation, standalone System 1 achieves 66.18% on DexJoCo, leading evaluated policies without tactile input, 53.79% on the 19-task DexVerse benchmark, leading compared methods, and 33.6% stable success on Bench2Dex. Across 6 real-world contact-rich dexterous manipulation tasks, the complete SageVLA-D0 system achieves 85.7% mean success, exceeding System 1 alone by 40.0%, $π_{0.5}$ by 32.38%, and ForceVLA by 52.38%.",
-          "timestamp": "2026-12-01T17:56:47",
-          "url": "https://arxiv.org/abs/2612.02556v1",
-          "extras": {
-            "data_origin": "arXiv",
-            "authors": "Yangkun Zhu, Yifan Zhu, Chengyu Lin, Jiaqi Quan, Zilong Xie, Wensi Huang, Yang Li, Minghao Liu, Jinda Du, Xingyu Ji, Yao Mu, Tutian Tang, Haoxiang Ma, Junhao Cai, Dong Wei, Jianwei Niu, Xiaoxu Xu, Yuan Xie, Fengming Shi, Wenqiang Xu, Xueyue Zhu, Yifu Yuan, Ce Hao, Jinhui Ye, Shiquan Wang, Cewu Lu, Qiaojun Yu, Weinan Zhang",
-            "updated": "2026-12-01T17:56:47"
-          }
         }
       ]
     },
@@ -320,5 +201,5 @@
       "items": []
     }
   },
-  "summary": "**Key Developments:**\n\n* Several new AI-powered tools were launched on Product Hunt, including Xtensio for ChatGPT and Claude, Motn 2.0 for creating video ads in Claude and ChatGPT, Dots for ChatGPT Plus, Pictory for creating complete videos in various AI systems, and Ripply Notes for sticky notes in ChatGPT, Claude, and Gemini chats.\n* NVIDIA researchers announced breakthroughs in quantum computing, with advances in error-correction, super-intelligence, and simulation.\n* OpenAI expanded its partnership with Salesforce, making sales, marketing, and revenue operations workflows available in ChatGPT and Dots.\n* Researchers published several papers on various AI topics, including sentiment analysis, dictionary examples, question-aware path tracing, resume optimization, and high-frequency interaction-aware dexterous manipulation.\n* The demand for frontier intelligence, including large language models, is growing across various industries.\n\n**Trend:**\nThe trend is towards the increasing adoption of AI-powered tools and technologies, with a focus on improving efficiency, productivity, and user experience. This is reflected in the launch of new tools and services, such as Xtensio and Motn 2.0, and the expansion of partnerships between tech companies like OpenAI and Salesforce. Additionally, researchers are making significant progress in various AI areas, including natural language processing, computer vision, and robotics."
+  "summary": "**Key Developments in AI and Cloud Computing**\n\nHere are 6 key developments with insights:\n\n* **AWS and Amazon Bedrock Integration**: AWS has rolled out a governed generative AI inference solution on Amazon Bedrock, allowing platform and IT teams to deploy Claude, OpenAI, and open-weight models while rebuilding sign-in, model and Region policy, and usage tracking for every client.\n* **NVIDIA News**: NVIDIA has been actively promoting their Open Models Invite, which enables researchers to break ground across fields, and has been involved in the re-industrialization of America through advanced semiconductors and supply chains.\n* **ChatGPT and Claude Integrations**: Several companies have launched integrations with ChatGPT and Claude, including Xtensio, Motn 2.0, Dots for ChatGPT Plus, Pictory, and Ripply Notes, which utilize these AI models for various tasks and workflows.\n* **OpenAI and Salesforce Partnership**: OpenAI and Salesforce have expanded their partnership to bring Salesforce workflows to ChatGPT and dots through an updated plugin.\n* **Joint Statement on Transition to Post-Quantum Cryptography**: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have jointly backed the US call for faster adoption of NIST's post-quantum cryptography standards.\n* **Genesis Mission's First Year**: The US Department of Energy's Genesis Mission has completed its first year, with NVIDIA's Ian Buck and Darío Gil providing an update on the mission's progress.\n\n**Trend: Growing Adoption of Generative AI and Cloud Computing**\n\nThe growing adoption of generative AI and cloud computing is a trend that is becoming increasingly prominent in the tech industry. This trend is driven by the increasing demand for AI-powered tools and services, as well as the need for scalable and secure cloud infrastructure. The integrations and partnerships mentioned above are a testament to this trend, as companies look to leverage these technologies to drive innovation and growth."
 }
