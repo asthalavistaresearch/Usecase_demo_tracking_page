@@ -1,26 +1,44 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-09T14:06:54.277Z",
+  "timestamp": "2026-12-10T16:16:32.034Z",
   "categories": {
     "news": {
-      "count": 21,
+      "count": 16,
       "items": [
         {
-          "subject": "AWS: Build a governed generative AI inference solution on Amazon Bedrock",
-          "body": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.",
-          "timestamp": "2026-12-08T04:00:02",
-          "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+          "subject": "Product Hunt Launch: GrowDesk",
+          "body": "See what ChatGPT says about your business, then fix it",
+          "timestamp": "2026-12-09T09:10:02",
+          "url": "https://www.producthunt.com/products/growdesk",
           "extras": {
-            "data_origin": "AWS AI News"
+            "data_origin": "Product Hunt"
           }
         },
         {
-          "subject": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-          "body": "Researchers are best equipped to solve the problems that have long stumped...",
-          "timestamp": "2026-12-08T04:00:02",
-          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+          "subject": "Millennium expands access to OpenAI models and expertise",
+          "body": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+          "timestamp": "2026-12-09T04:12:02",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+          "body": "Perplexity is extending agents from the cloud to users’ local machines with...",
+          "timestamp": "2026-12-09T04:12:02",
+          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
           "extras": {
             "data_origin": "NVIDIA News"
+          }
+        },
+        {
+          "subject": "AWS: Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+          "body": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
+          "timestamp": "2026-12-09T04:12:02",
+          "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+          "extras": {
+            "data_origin": "AWS AI News"
           }
         },
         {
@@ -33,12 +51,21 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: Xtensio for Claude and ChatGPT",
-          "body": "AI researches, writes, designs. Team edits.",
-          "timestamp": "2026-12-07T08:34:02",
-          "url": "https://www.producthunt.com/products/xtensio",
+          "subject": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+          "body": "Researchers are best equipped to solve the problems that have long stumped...",
+          "timestamp": "2026-12-08T04:00:02",
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
           "extras": {
-            "data_origin": "Product Hunt"
+            "data_origin": "NVIDIA News"
+          }
+        },
+        {
+          "subject": "AWS: Build a governed generative AI inference solution on Amazon Bedrock",
+          "body": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.",
+          "timestamp": "2026-12-08T04:00:02",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+          "extras": {
+            "data_origin": "AWS AI News"
           }
         },
         {
@@ -51,19 +78,10 @@
           }
         },
         {
-          "subject": "Product Hunt Launch: Dots for ChatGPT Plus",
-          "body": "Your always-on AI agent now available on ChatGPT Plus",
-          "timestamp": "2026-12-04T09:07:02",
-          "url": "https://www.producthunt.com/products/dots-by-openai",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Pictory",
-          "body": "Make complete videos in Pictory, Claude, or ChatGPT",
-          "timestamp": "2026-12-04T09:07:02",
-          "url": "https://www.producthunt.com/products/pictory",
+          "subject": "Product Hunt Launch: Xtensio for Claude and ChatGPT",
+          "body": "AI researches, writes, designs. Team edits.",
+          "timestamp": "2026-12-07T08:34:02",
+          "url": "https://www.producthunt.com/products/xtensio",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -78,19 +96,37 @@
           }
         },
         {
-          "subject": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-          "body": "The grid is built for rush hour. Traditional data centers work like...",
+          "subject": "Product Hunt Launch: Pictory",
+          "body": "Make complete videos in Pictory, Claude, or ChatGPT",
+          "timestamp": "2026-12-04T09:07:02",
+          "url": "https://www.producthunt.com/products/pictory",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Product Hunt Launch: Dots for ChatGPT Plus",
+          "body": "Your always-on AI agent now available on ChatGPT Plus",
+          "timestamp": "2026-12-04T09:07:02",
+          "url": "https://www.producthunt.com/products/dots-by-openai",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+          "body": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at...",
           "timestamp": "2026-12-04T04:00:02",
-          "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
           "extras": {
             "data_origin": "NVIDIA News"
           }
         },
         {
-          "subject": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-          "body": "At a time when the world is expected to face a shortage...",
+          "subject": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+          "body": "The grid is built for rush hour. Traditional data centers work like...",
           "timestamp": "2026-12-04T04:00:02",
-          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+          "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
           "extras": {
             "data_origin": "NVIDIA News"
           }
@@ -105,93 +141,12 @@
           }
         },
         {
-          "subject": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-          "body": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at...",
+          "subject": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+          "body": "At a time when the world is expected to face a shortage...",
           "timestamp": "2026-12-04T04:00:02",
-          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
           "extras": {
             "data_origin": "NVIDIA News"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: siliXon",
-          "body": "Design and order circuit boards from ChatGPT or Claude",
-          "timestamp": "2026-12-03T09:21:02",
-          "url": "https://www.producthunt.com/products/silixon",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: athletedata MCP",
-          "body": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-          "timestamp": "2026-12-03T09:21:02",
-          "url": "https://www.producthunt.com/products/athletedata-mcp",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "The demand for frontier intelligence",
-          "body": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-          "timestamp": "2026-12-03T05:31:02",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
-          "body": "Safety and capability aren’t a trade-off. NVIDIA founder and CEO Jensen Huang...",
-          "timestamp": "2026-12-03T05:31:02",
-          "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
-          "extras": {
-            "data_origin": "NVIDIA News"
-          }
-        },
-        {
-          "subject": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-          "body": "In just one year, the U. S. Department of Energy (DOE)’s Genesis Mission...",
-          "timestamp": "2026-12-03T05:31:02",
-          "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-          "extras": {
-            "data_origin": "NVIDIA News"
-          }
-        },
-        {
-          "subject": "Bringing dots to more people in ChatGPT",
-          "body": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-          "timestamp": "2026-12-03T05:31:02",
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-          "body": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-          "timestamp": "2026-12-03T05:31:02",
-          "url": "https://openai.com/business/customer-stories/godaddy",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "Joint statement on transition to post-quantum cryptography",
-          "body": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U. S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-          "timestamp": "2026-12-03T05:31:02",
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "body": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-          "timestamp": "2026-12-03T05:31:02",
-          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-          "extras": {
-            "data_origin": "OpenAI News"
           }
         }
       ]
@@ -201,5 +156,5 @@
       "items": []
     }
   },
-  "summary": "**Key Developments in AI and Cloud Computing**\n\nHere are 6 key developments with insights:\n\n* **AWS and Amazon Bedrock Integration**: AWS has rolled out a governed generative AI inference solution on Amazon Bedrock, allowing platform and IT teams to deploy Claude, OpenAI, and open-weight models while rebuilding sign-in, model and Region policy, and usage tracking for every client.\n* **NVIDIA News**: NVIDIA has been actively promoting their Open Models Invite, which enables researchers to break ground across fields, and has been involved in the re-industrialization of America through advanced semiconductors and supply chains.\n* **ChatGPT and Claude Integrations**: Several companies have launched integrations with ChatGPT and Claude, including Xtensio, Motn 2.0, Dots for ChatGPT Plus, Pictory, and Ripply Notes, which utilize these AI models for various tasks and workflows.\n* **OpenAI and Salesforce Partnership**: OpenAI and Salesforce have expanded their partnership to bring Salesforce workflows to ChatGPT and dots through an updated plugin.\n* **Joint Statement on Transition to Post-Quantum Cryptography**: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have jointly backed the US call for faster adoption of NIST's post-quantum cryptography standards.\n* **Genesis Mission's First Year**: The US Department of Energy's Genesis Mission has completed its first year, with NVIDIA's Ian Buck and Darío Gil providing an update on the mission's progress.\n\n**Trend: Growing Adoption of Generative AI and Cloud Computing**\n\nThe growing adoption of generative AI and cloud computing is a trend that is becoming increasingly prominent in the tech industry. This trend is driven by the increasing demand for AI-powered tools and services, as well as the need for scalable and secure cloud infrastructure. The integrations and partnerships mentioned above are a testament to this trend, as companies look to leverage these technologies to drive innovation and growth."
+  "summary": "**Recent Developments and Insights:**\n\nHere are four key developments with insight:\n\n* **GrowDesk**: Product Hunt has launched GrowDesk, a platform that allows businesses to receive feedback from ChatGPT and then fix their business strategy based on insights gained. This indicates an increasing interest in AI-driven business growth and optimization.\n* **Millennium and OpenAI Collaboration**: Millennium has expanded its access to OpenAI models and expertise, including ChatGPT and Codex. This partnership highlights the growing demand for advanced AI capabilities and the investment potential in AI-driven services.\n* **NVIDIA and AI Research**: NVIDIA has made significant strides in AI research, releasing several open models for researchers to explore. This includes open-weight models, indicating a shift towards more transparent and community-driven AI development.\n* **Amazon AI and Governance**: Amazon has introduced a platform for governed generative AI inference, emphasizing the need for control and security in AI deployments, particularly in enterprise settings.\n\n**Trend: Integration of AI and Business**\n\nThe recent developments suggest a trend towards the integration of AI and business, with companies seeking to leverage AI-driven insights and solutions to drive growth and optimization. This integration is happening across sectors, from business strategy to healthcare and manufacturing, and indicates a rapidly evolving landscape in which AI plays a central role."
 }
