@@ -1,17 +1,80 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-11T17:31:03.820Z",
+  "timestamp": "2026-12-12T16:22:26.477Z",
   "categories": {
     "news": {
-      "count": 13,
+      "count": 21,
       "items": [
         {
-          "subject": "Product Hunt Launch: AI Search Console by Writesonic",
-          "body": "Search Console for ChatGPT: from mention to conversion",
-          "timestamp": "2026-12-10T08:41:02",
-          "url": "https://www.producthunt.com/products/writesonic-2",
+          "subject": "Product Hunt Launch: GPT-6.3 Astra",
+          "body": "OpenAI's new flagship that sees, hears and works for hours",
+          "timestamp": "2026-12-12T11:18:02",
+          "url": "https://www.producthunt.com/products/openai",
           "extras": {
             "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "Introducing GPT‑6.3 Astra",
+          "body": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "timestamp": "2026-12-12T04:00:02",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "Reconstructing molecular structures with AI",
+          "body": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+          "timestamp": "2026-12-11T04:00:01",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "Additional privacy information for Australian users",
+          "body": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+          "timestamp": "2026-12-11T04:00:01",
+          "url": "https://openai.com/policies/au-privacy-information",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "Honoring human rights defenders",
+          "body": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+          "timestamp": "2026-12-11T04:00:01",
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "Investing in San Francisco",
+          "body": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+          "timestamp": "2026-12-11T04:00:01",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald",
+          "body": "What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to a candidate ready for clinical trials?\na16z’s Lisha Li sits down with Tacit Labs co-founder and CEO Nicole Fitzgerald to discuss why science may be the next major frontier for model capabilities after language, coding, and mathematics. Fitzgerald argues that the missing ingredient is not only better models of biology, but data capturing how scientists actually work: designing experiments, reconciling noisy evidence, and deciding what to do next.\nThey discuss Tacit’s work with OpenAI on LifeSciBench, the path toward longer-horizon scientific agents, and Fitzgerald’s provocative end state: “zero-person biotech,” where drug discovery becomes increasingly autonomous and dramatically cheaper.",
+          "timestamp": "2026-12-11T04:00:01",
+          "url": "https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj",
+          "extras": {
+            "data_origin": "a16z"
+          }
+        },
+        {
+          "subject": "New updates to SynthID Detector",
+          "body": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen  giving you more context in one place. Today, Google Cloud is also making the Verify AI API generally available for images, bringing together C2PA Content Credentials and broader AI image detection in a single API.",
+          "timestamp": "2026-12-11T04:00:01",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "extras": {
+            "data_origin": "Google AI News"
           }
         },
         {
@@ -24,12 +87,12 @@
           }
         },
         {
-          "subject": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "body": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-          "timestamp": "2026-12-10T04:00:02",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "subject": "Product Hunt Launch: AI Search Console by Writesonic",
+          "body": "Search Console for ChatGPT: from mention to conversion",
+          "timestamp": "2026-12-10T08:41:02",
+          "url": "https://www.producthunt.com/products/writesonic-2",
           "extras": {
-            "data_origin": "OpenAI News"
+            "data_origin": "Product Hunt"
           }
         },
         {
@@ -37,6 +100,15 @@
           "body": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
           "timestamp": "2026-12-10T04:00:02",
           "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "body": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+          "timestamp": "2026-12-10T04:00:02",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
           "extras": {
             "data_origin": "OpenAI News"
           }
@@ -51,12 +123,12 @@
           }
         },
         {
-          "subject": "Millennium expands access to OpenAI models and expertise",
-          "body": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+          "subject": "AWS: Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+          "body": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
           "timestamp": "2026-12-09T04:12:02",
-          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
           "extras": {
-            "data_origin": "OpenAI News"
+            "data_origin": "AWS AI News"
           }
         },
         {
@@ -69,21 +141,21 @@
           }
         },
         {
-          "subject": "AWS: Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
-          "body": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
+          "subject": "Millennium expands access to OpenAI models and expertise",
+          "body": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
           "timestamp": "2026-12-09T04:12:02",
-          "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
           "extras": {
-            "data_origin": "AWS AI News"
+            "data_origin": "OpenAI News"
           }
         },
         {
-          "subject": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-          "body": "In many ways, the new industrial revolution underway can seem like something...",
+          "subject": "AWS: Build a governed generative AI inference solution on Amazon Bedrock",
+          "body": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.",
           "timestamp": "2026-12-08T04:00:02",
-          "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
           "extras": {
-            "data_origin": "NVIDIA News"
+            "data_origin": "AWS AI News"
           }
         },
         {
@@ -96,12 +168,12 @@
           }
         },
         {
-          "subject": "AWS: Build a governed generative AI inference solution on Amazon Bedrock",
-          "body": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.",
+          "subject": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+          "body": "In many ways, the new industrial revolution underway can seem like something...",
           "timestamp": "2026-12-08T04:00:02",
-          "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+          "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
           "extras": {
-            "data_origin": "AWS AI News"
+            "data_origin": "NVIDIA News"
           }
         },
         {
@@ -129,5 +201,5 @@
       "items": []
     }
   },
-  "summary": "**Key Developments in AI:**\n\n### Latest Product Hunts and Launches:\n• **Writesonic AI Search Console**: A tool designed to enhance the capabilities of ChatGPT by optimizing mention to conversion rates.\n• **Dotmail by OpenAI**: An email service that enables ChatGPT agents to have their own email addresses.\n• **GrowDesk**: A tool that uses ChatGPT to provide insights on a business and allow for improvement.\n• **Motn 2.0**: A video ad creation and editing tool that utilizes Claude and ChatGPT.\n\n### Partnerships and Collaborations:\n• **OpenAI and Moonshot Partnership**: Strengthening ChatGPT safeguards through in-chat warnings and temporary account pauses to prevent violence-related harm.\n• **Mazda and OpenAI's Astra**: Using AI agents for automotive design, incorporating simulations to test crash components, improve aerodynamics, and inform future research.\n\n### AI Adoption and Expansion:\n• **Millennium expands access to OpenAI models and expertise**: Under a multiyear agreement, OpenAI engineers will continue to work with Millennium's teams to enhance access to AI capabilities.\n\n**Trend:** The increasing focus on utilizing AI to enhance and optimize various industries, such as automotive, manufacturing, and business. AI is being employed to improve efficiency, safety, and innovation, resulting in significant advancements in these sectors. This trend is expected to continue as more organizations recognize the potential of AI to drive growth and success."
+  "summary": "Here are 6 key developments with insight and 1 trend:\n\n**Developments:**\n\n* **GPT-6.3 Astra Launch**: OpenAI has launched its new flagship model, GPT-6.3 Astra, which sees, hears, and works for hours. This model is expected to revolutionize industries and make tasks more efficient.\n* **CryoAnalysisBench Milestone**: OpenAI and Ligo Biosciences have achieved a milestone in reconstructing molecular structures with AI, with GPT-6.2 Astra matching expert results on some simpler molecular structures.\n* **Investment in San Francisco Housing**: OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund to help stalled housing projects in San Francisco break ground.\n* **Product Hunt Launches**: Multiple AI-powered products have been launched on Product Hunt, including Dotmail by OpenAI, AI Search Console by Writesonic, GrowDesk, Motn 2.0, and Xtensio for Claude and ChatGPT.\n* **Collaboration with Mazda**: OpenAI and Mazda are exploring AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.\n* **Partnership with Moonshot**: OpenAI and Moonshot are partnering to introduce earlier interventions to help prevent violence-related harm in ChatGPT.\n\n**Trend:**\n\n* **Expansion of AI Applications**: The trend observed in these developments is the rapid expansion of AI applications across various industries, including automotive design, biotechnology, housing, and healthcare. AI models like GPT-6.3 Astra are becoming increasingly powerful and efficient, and companies are exploring new ways to integrate AI into their operations. This trend is expected to continue in the coming years, with AI playing a more prominent role in shaping industries and solving complex problems."
 }
