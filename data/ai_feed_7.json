@@ -1,10 +1,28 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-16T13:05:42.861Z",
+  "timestamp": "2026-12-17T07:58:58.797Z",
   "categories": {
     "news": {
       "count": 16,
       "items": [
+        {
+          "subject": "Dynamic Weird Machine Programming",
+          "body": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+          "timestamp": "2026-12-16T04:00:02",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "How Meesho lets AI clear low-risk pull requests",
+          "body": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+          "timestamp": "2026-12-16T04:00:02",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
         {
           "subject": "Product Hunt Launch: Skydive in ChatGPT",
           "body": "Speak or type and ChatGPT runs your Mac, 10x faster",
@@ -130,24 +148,6 @@
           "extras": {
             "data_origin": "Product Hunt"
           }
-        },
-        {
-          "subject": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "body": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-          "timestamp": "2026-12-10T04:00:02",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "body": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-          "timestamp": "2026-12-10T04:00:02",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
         }
       ]
     },
@@ -156,5 +156,5 @@
       "items": []
     }
   },
-  "summary": "**Key Developments with Insight:**\n\n* **Launch of GPT-6.3 Astra:** OpenAI has introduced its new flagship model, GPT-6.3 Astra, which can see, hear, and work for hours, marking a significant advancement in AI capabilities. This model is set to revolutionize various industries, including language processing, audio processing, and more.\n* **Product Hunt Launch of Dotmail by OpenAI:** OpenAI has launched a product called Dotmail, which allows ChatGPT agents to have their own email addresses, further integrating AI into everyday applications.\n* **Moonshot Partnership:** OpenAI has partnered with Moonshot to introduce earlier interventions to prevent violence-related harm in ChatGPT conversations, strengthening the platform's safety features and providing users with more controls.\n* **Investment in San Francisco Housing:** OpenAI has committed up to $100 million in loans to the Housing Accelerator Fund to help break ground on stalled housing projects in San Francisco.\n* **OpenAI's commitment to preserving human understanding:** OpenAI has outlined its plans to keep AI research under human direction, emphasizing the importance of preserving human understanding and decision-making in the age of superintelligence.\n* **Google's SynthID Detector updates:** Google has made updates to its SynthID Detector, which checks uploaded images, video, and audio for AI-generated content, providing users with more context and control over AI-generated materials.\n\n**Trend:**\nThe trend in this news is the rapidly increasing integration of AI into various aspects of life, from everyday applications like email and conversation to industries like automotive design and biotechnology. OpenAI is at the forefront of this trend, pushing the boundaries of AI capabilities and collaborating with other companies to create a more AI-driven future."
+  "summary": "**Key Developments:**\n\n* **OpenAI uses dynamic weaving to discover new exploitation for an NGINX HTTP/2 vulnerability using GPT-6 Cyber and dynamic weird machine programming.** This shows a potential vulnerability that was previously thought to be less exploitable can now be more reliably exploited with new AI technologies.\n* **Meesho integrates OpenAI's GPT-6.1 Sol and Codex SDK into its code review system to check for proven bugs and flag higher-risk changes for human review.** This collaboration demonstrates the potential for AI in improving coding efficiency and reducing errors.\n* **OpenAI releases GPT-6.3 Astra, a new model that can see, hear, and work for hours, which could be a flagship model for complex tasks.** This development highlights OpenAI's commitment to improving its models and pushing the boundaries of AI capabilities.\n* **Google updates SynthID Detector to include C2PA Content Credentials and imperceptible SynthID watermarks, which can help provide more context to users about AI-generated content.** This enhancement aims to improve accountability and transparency in AI-generated content.\n* **OpenAI invests $100 million in loans to the Housing Accelerator Fund in San Francisco to help stalled housing projects break ground.** This investment demonstrates OpenAI's commitment to using its resources for social good and improving the local community.\n* **OpenAI releases a new tool called CryoAnalysisBench, which was built in collaboration with Ligo Biosciences to test AI on 100 cryo-EM tasks using GPT-6.2 Astra.** This development shows OpenAI's effort to improve its AI's capabilities in molecular structure reconstruction.\n\n**Trend:** **Expanding AI capabilities across multiple domains**: OpenAI and other AI companies are expanding their AI capabilities across various domains such as language, coding, mathematics, science, and even social good (as seen with the investment in San Francisco's housing projects). This trend shows that AI is no longer confined to individual tasks, but rather being used to improve multiple aspects of our lives."
 }
