@@ -1,10 +1,28 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-21T08:18:57.149Z",
+  "timestamp": "2026-12-22T08:22:07.379Z",
   "categories": {
     "news": {
-      "count": 12,
+      "count": 11,
       "items": [
+        {
+          "subject": "Product Hunt Launch: SEO MCP by Screpy",
+          "body": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
+          "timestamp": "2026-12-21T10:07:01",
+          "url": "https://www.producthunt.com/products/screpy",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji",
+          "body": "The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier Head of Research Tim Roughgarden and Research Partner Scott Duke Kominers to examine what the data says about how companies adopt AI, why some organizations capture more value than others, and where the marginal returns on AI spend are highest.\nThey discuss organizational change, token budgets, generalized versus specialized models, human-AI complements, and a fundamental economic question: should we think of AI as capital, labor, or an entirely new input to production?",
+          "timestamp": "2026-12-21T04:00:01",
+          "url": "https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m",
+          "extras": {
+            "data_origin": "a16z"
+          }
+        },
         {
           "subject": "How we built Intelligent UI in ChatGPT",
           "body": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
@@ -85,33 +103,6 @@
           "extras": {
             "data_origin": "Product Hunt"
           }
-        },
-        {
-          "subject": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-          "body": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-          "timestamp": "2026-12-15T04:00:02",
-          "url": "https://openai.com/index/norad-tracks-santa-2026",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "Preserving human understanding in the age of superintelligence",
-          "body": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-          "timestamp": "2026-12-15T04:00:02",
-          "url": "https://openai.com/index/preserving-human-understanding",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Brandy",
-          "body": "See what ChatGPT, Gemini and Perplexity say about you",
-          "timestamp": "2026-12-14T08:40:02",
-          "url": "https://www.producthunt.com/products/brandy-6",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
         }
       ]
     },
@@ -131,5 +122,5 @@
       ]
     }
   },
-  "summary": "**Key Developments Summary**\n\nHere are the key developments in the provided data:\n\n* **Intelligent UI in ChatGPT:** OpenAI has built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.\n* **GPT-Live-1.2 with full-duplex video:** OpenAI has introduced GPT-Live-1.2, which brings full-duplex video to ChatGPT and the OpenAI API, allowing real-time video and audio feedback.\n* **AI adoption in various industries:** Several companies, such as Abundance Wealth Counselors and Meesho, are leveraging OpenAI's AI technologies to automate paperwork, build custom tools, and catch issues before they become problems.\n* **New products and features:** Product Hunt has launched several new products and features, including Bombastra, Skydive in ChatGPT, and Brandy, which utilize OpenAI's technologies.\n* **NGINX HTTP/2 vulnerability assessment:** OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.\n\n**Trend: Increase in AI Adoption and Development**\n\nThe trend in the provided data is the increasing adoption and development of AI technologies by various companies and industries. OpenAI's technologies are being used to automate tasks, build custom tools, and catch issues before they become problems. This trend is expected to continue as AI becomes more prevalent and integral to various industries."
+  "summary": "Here are the key developments with insight in 4-6 bullet points:\n\n* **OpenAI's Continued Advancements:** OpenAI has been at the forefront of AI developments, with notable progress in Intelligent UI, GPT-Live-1.2, and its applications in various industries. Their research on dynamic weird machine programming and use cases like code review system with GPT-6.1 Sol and Codex SDK demonstrate their commitment to pushing the boundaries of AI capabilities.\n* **Increasing Adoption of AI:** The Merriam-Webster word of the year, 'agency,' highlights the growing importance of AI in human lives. Companies like Meesho, Abundance Wealth Counselors, and PerfectTed are leveraging AI to automate tasks, build custom tools, and improve their efficiency. This trend underscores the increasing adoption of AI in various sectors.\n* **GPT-6 and Codex SDK:** The development of GPT-6 Cyber and its integration with Codex SDK showcases OpenAI's focus on AI-powered automation. This technology has numerous applications, from code review systems to automating paperwork and building custom tools.\n* **ChatGPT and OpenAI API:** ChatGPT's integration with full-duplex video, courtesy of GPT-Live-1.2, enhances its capabilities as a conversational AI platform. This development demonstrates OpenAI's dedication to continuously improving its technology.\n* **Business Adoption:** The success of companies like Meesho and Abundance Wealth Counselors in leveraging AI for their businesses highlights the potential of AI in driving efficiency and productivity.\n\nTrend: **Mainstream Adoption of AI:** The increasing adoption of AI in various industries, from small wealth firms to large companies like Meesho, indicates a shift towards mainstream acceptance of AI technology. This trend is likely to continue as AI becomes more sophisticated and its applications expand across different sectors."
 }
