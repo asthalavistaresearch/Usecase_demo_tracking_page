@@ -1,10 +1,28 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-23T08:13:03.099Z",
+  "timestamp": "2026-12-24T08:10:36.493Z",
   "categories": {
     "news": {
-      "count": 13,
+      "count": 15,
       "items": [
+        {
+          "subject": "An update on OpenAI’s approach to safety cases",
+          "body": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+          "timestamp": "2026-12-23T04:00:02",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
+        {
+          "subject": "Opening an OpenAI Office in Canada",
+          "body": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+          "timestamp": "2026-12-23T04:00:02",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "extras": {
+            "data_origin": "OpenAI News"
+          }
+        },
         {
           "subject": "Product Hunt Launch: GPT-Ada",
           "body": "OpenAI's new frontier model for chips, code and robots",
@@ -125,13 +143,23 @@
       ]
     },
     "models": {
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "subject": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
           "body": "[\"transformers\", \"safetensors\", \"nemotron_h\", \"text-generation\", \"nvidia\", \"nemotron-labs-cascade-3\", \"mixture-of-experts\", \"reasoning\", \"agentic-coding\", \"tool-use\", \"conversational\", \"custom_code\", \"base_model:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16\", \"base_model:finetune:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16\", \"license:other\", \"eval-results\", \"endpoints_compatible\", \"region:us\"]",
-          "timestamp": "2026-12-22T09:20:07",
+          "timestamp": "2026-12-23T22:19:24",
           "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "extras": {
+            "data_origin": "huggingface",
+            "namespace": "nvidia"
+          }
+        },
+        {
+          "subject": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+          "body": "[\"transformers\", \"safetensors\", \"dory2\", \"text-generation\", \"nvidia\", \"pytorch\", \"nemotron-labs\", \"dory\", \"conversational\", \"en\", \"dataset:nvidia/nemotron-post-training-v3\", \"dataset:nvidia/nemotron-pre-training-datasets\", \"arxiv:2610.12582\", \"license:other\", \"endpoints_compatible\", \"region:us\"]",
+          "timestamp": "2026-12-22T17:51:58",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
           "extras": {
             "data_origin": "huggingface",
             "namespace": "nvidia"
@@ -140,5 +168,5 @@
       ]
     }
   },
-  "summary": "Here are the key developments in 6 bullet points with insight, along with a trend:\n\n**Key Developments:**\n\n* **OpenAI's GPT-Ada model shows potential in solving complex scientific problems**: GPT-Ada, a new frontier model, has helped physicists model an accelerating universe and simulate the Standard Model in real time, marking a significant breakthrough in scientific research.\n* **GPT-Ada demonstrates its capabilities in game development**: OpenAI used GPT-Ada to build two games in two weeks, showcasing its potential in creative fields such as game development.\n* **GPT-6.2 Cyber model launched for cybersecurity purposes**: OpenAI introduced GPT-6.2 Cyber, a model designed for vulnerability research and binary reverse engineering, providing a new tool for cybersecurity professionals.\n* **OpenAI's Voyager program offers access to advanced AI capabilities**: The Voyager program, launched by OpenAI, gives companies and researchers access to the next major leaps in AI capabilities, enabling them to solve longstanding problems and achieve previously impossible results.\n* **OpenAI's ChatGPT and other models are becoming increasingly human-like**: With ChatGPT passing the Turing test at rates of at least 50%, models are becoming increasingly human-like, raising questions about the future of human-AI collaboration and the potential for AI to take on more complex tasks.\n* **Enterprise adoption of AI is becoming a critical factor in achieving AGI**: According to OpenAI's Chief Economist Ronnie Chatterji, the path to Artificial General Intelligence (AGI) runs through the enterprise, highlighting the importance of organizational change and adoption of AI technology in achieving AGI.\n\n**Trend:**\n**Increasing human-AI collaboration**: As AI models become more advanced and human-like, there is a growing need to develop new ways for humans and AI systems to collaborate effectively. This trend is likely to continue, with organizations and researchers working to develop more sophisticated interfaces and models that can learn from and respond to human input."
+  "summary": "**Key Developments with Insight:**\n\n* **OpenAI's Safety Cases Update:** OpenAI has introduced a new approach to safety cases, which assess the alignment, containment, and monitoring of their models. This initiative aims to ensure that their AI systems are safe and reliable.\n* **GPT-Ada's Application in Physics and Game Development:** GPT-Ada, a new frontier model, has been used in various applications, including physics and game development. It has helped physicists model an accelerating universe and move closer to simulating the Standard Model in real-time. Additionally, GPT-Ada has been used to build two games in two weeks.\n* **GPT-6.2 Cyber's Launch:** OpenAI has introduced GPT-6.2 Cyber, a cybersecurity model for vulnerability research and binary reverse engineering. This model is available through Daybreak Red and is expected to enhance the company's cybersecurity capabilities.\n* **AI Adoption in the Enterprise:** OpenAI's Chief Economist, Ronnie Chatterji, has argued that the path to AGI runs through the enterprise. He has discussed the importance of organizational change, token budgets, and human-AI complements in adopting AI.\n\n**Trend:**\n\n**AI's Increasing Application Across Industries:** The data suggests that AI is being increasingly applied across various industries, including physics, game development, cybersecurity, and finance. This trend is expected to continue as companies and researchers explore the potential of AI to solve complex problems and drive innovation.\n\n**Insight:** The increasing application of AI across industries highlights the growing importance of this technology in driving innovation and solving complex problems. As AI continues to advance, it is likely to have a significant impact on various sectors, leading to increased efficiency, productivity, and economic growth."
 }
