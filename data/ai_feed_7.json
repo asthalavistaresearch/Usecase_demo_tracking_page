@@ -1,10 +1,19 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-24T08:10:36.493Z",
+  "timestamp": "2026-12-25T08:28:46.068Z",
   "categories": {
     "news": {
-      "count": 15,
+      "count": 14,
       "items": [
+        {
+          "subject": "Product Hunt Launch: ChatGPT Dot for Meetings",
+          "body": "An AI meeting assistant that acts on your next steps",
+          "timestamp": "2026-12-24T08:40:02",
+          "url": "https://www.producthunt.com/products/openai",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
         {
           "subject": "An update on OpenAI’s approach to safety cases",
           "body": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
@@ -121,35 +130,27 @@
           "extras": {
             "data_origin": "Product Hunt"
           }
-        },
-        {
-          "subject": "The words for the year include ‘agency’ and ‘human.’ Now why would that be?",
-          "body": "The models being developed by OpenAI, Meta and others are currently passing the Turing test at rates of at least 50%.",
-          "timestamp": "2026-12-18T04:00:02",
-          "url": "https://fortune.com/2026/12/16/merriam-webster-word-of-the-year-agency-chatgpt-clever-hans/",
-          "extras": {
-            "data_origin": "Fortune"
-          }
-        },
-        {
-          "subject": "PerfectTed is making AI everyone’s advantage",
-          "body": "From first sketches to nationwide campaigns, PerfectTed is using OpenAI to help a growing team make more of its own ideas.",
-          "timestamp": "2026-12-18T04:00:02",
-          "url": "https://openai.com/business/customer-stories/perfectted",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
         }
       ]
     },
     "models": {
-      "count": 2,
+      "count": 3,
       "items": [
         {
           "subject": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
           "body": "[\"transformers\", \"safetensors\", \"nemotron_h\", \"text-generation\", \"nvidia\", \"nemotron-labs-cascade-3\", \"mixture-of-experts\", \"reasoning\", \"agentic-coding\", \"tool-use\", \"conversational\", \"custom_code\", \"base_model:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16\", \"base_model:finetune:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16\", \"license:other\", \"eval-results\", \"endpoints_compatible\", \"region:us\"]",
           "timestamp": "2026-12-23T22:19:24",
           "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "extras": {
+            "data_origin": "huggingface",
+            "namespace": "nvidia"
+          }
+        },
+        {
+          "subject": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "body": "[\"llama.cpp\", \"gguf\", \"nvidia\", \"nemotron-labs\", \"dory\", \"text-generation\", \"en\", \"dataset:nvidia/nemotron-post-training-v3\", \"dataset:nvidia/nemotron-pre-training-datasets\", \"arxiv:2610.12582\", \"license:other\", \"endpoints_compatible\", \"region:us\", \"conversational\"]",
+          "timestamp": "2026-12-22T17:52:49",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
           "extras": {
             "data_origin": "huggingface",
             "namespace": "nvidia"
@@ -168,5 +169,5 @@
       ]
     }
   },
-  "summary": "**Key Developments with Insight:**\n\n* **OpenAI's Safety Cases Update:** OpenAI has introduced a new approach to safety cases, which assess the alignment, containment, and monitoring of their models. This initiative aims to ensure that their AI systems are safe and reliable.\n* **GPT-Ada's Application in Physics and Game Development:** GPT-Ada, a new frontier model, has been used in various applications, including physics and game development. It has helped physicists model an accelerating universe and move closer to simulating the Standard Model in real-time. Additionally, GPT-Ada has been used to build two games in two weeks.\n* **GPT-6.2 Cyber's Launch:** OpenAI has introduced GPT-6.2 Cyber, a cybersecurity model for vulnerability research and binary reverse engineering. This model is available through Daybreak Red and is expected to enhance the company's cybersecurity capabilities.\n* **AI Adoption in the Enterprise:** OpenAI's Chief Economist, Ronnie Chatterji, has argued that the path to AGI runs through the enterprise. He has discussed the importance of organizational change, token budgets, and human-AI complements in adopting AI.\n\n**Trend:**\n\n**AI's Increasing Application Across Industries:** The data suggests that AI is being increasingly applied across various industries, including physics, game development, cybersecurity, and finance. This trend is expected to continue as companies and researchers explore the potential of AI to solve complex problems and drive innovation.\n\n**Insight:** The increasing application of AI across industries highlights the growing importance of this technology in driving innovation and solving complex problems. As AI continues to advance, it is likely to have a significant impact on various sectors, leading to increased efficiency, productivity, and economic growth."
+  "summary": "**Summary of Key Developments:**\n\n1. **OpenAI Expands to Canada**: OpenAI is opening an office in Toronto, which will focus on hiring and utilizing local AI talent. This strategic move underscores the company's growing presence and interest in international markets.\n\n2. **Launch of ChatGPT Dot for Meetings**: ChatGPT Dot is an AI-powered meeting assistant designed to act on meeting participants' next steps. This innovative solution has the potential to revolutionize the way organizations conduct meetings and manage follow-ups.\n\n3. **GPT-Ada's Advancements in Physics and Game Development**: GPT-Ada, a new OpenAI model, has shown remarkable success in solving decades-old physics problems and contributing to the development of new games. This demonstrates the model's versatility and potential in various fields.\n\n4. **Introduction of GPT-6.2 Cyber**: OpenAI has unveiled GPT-6.2 Cyber, a model specifically designed for vulnerability research and binary reverse engineering. This marks the company's continued push into cybersecurity and a critical area of AI application.\n\n5. **Intelligent UI in ChatGPT**: OpenAI has introduced Intelligent UI, a new response format for ChatGPT. This breakthrough enables more efficient and natural human-AI interactions, further enhancing the user experience.\n\n6. **GPT-Live-1.2 with Full-Duplex Video**: OpenAI has enhanced its GPT-Live model to support full-duplex video, allowing real-time communication and more immersive interactions.\n\n**Trend: Expanding AI Applications**\n\nThe recent developments from OpenAI and Nvidia highlight the rapid expansion of AI applications across various sectors. From cybersecurity to physics, AI is becoming increasingly integral in tackling complex problems and enhancing user experiences. As AI technology continues to advance, we can expect to see more innovative solutions emerging in the coming years."
 }
