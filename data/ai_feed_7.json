@@ -1,10 +1,19 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-25T08:28:46.068Z",
+  "timestamp": "2026-12-26T08:02:50.665Z",
   "categories": {
     "news": {
-      "count": 14,
+      "count": 11,
       "items": [
+        {
+          "subject": "Product Hunt Launch: Sound Generation in ChatGPT and Codex",
+          "body": "Generate realistic sound for games, videos and animations",
+          "timestamp": "2026-12-25T09:06:03",
+          "url": "https://www.producthunt.com/products/openai-o3-mini",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
         {
           "subject": "Product Hunt Launch: ChatGPT Dot for Meetings",
           "body": "An AI meeting assistant that acts on your next steps",
@@ -94,47 +103,11 @@
           "extras": {
             "data_origin": "a16z"
           }
-        },
-        {
-          "subject": "How we built Intelligent UI in ChatGPT",
-          "body": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-          "timestamp": "2026-12-19T04:00:02",
-          "url": "https://openai.com/index/how-we-built-intelligent-ui",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "Introducing GPT-Live-1.2 with full-duplex video",
-          "body": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-          "timestamp": "2026-12-19T04:00:02",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "body": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-          "timestamp": "2026-12-19T04:00:02",
-          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: Bombastra",
-          "body": "Build shared worlds with ChatGPT and Astra 6.3",
-          "timestamp": "2026-12-18T09:07:01",
-          "url": "https://www.producthunt.com/products/bombastra",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
         }
       ]
     },
     "models": {
-      "count": 3,
+      "count": 4,
       "items": [
         {
           "subject": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -157,6 +130,16 @@
           }
         },
         {
+          "subject": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+          "body": "[\"transformers\", \"safetensors\", \"dory2\", \"text-generation\", \"nvidia\", \"pytorch\", \"nemotron-labs\", \"dory\", \"conversational\", \"en\", \"dataset:nvidia/nemotron-post-training-v3\", \"dataset:nvidia/nemotron-pre-training-datasets\", \"arxiv:2610.12582\", \"license:other\", \"endpoints_compatible\", \"region:us\"]",
+          "timestamp": "2026-12-22T17:52:25",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+          "extras": {
+            "data_origin": "huggingface",
+            "namespace": "nvidia"
+          }
+        },
+        {
           "subject": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
           "body": "[\"transformers\", \"safetensors\", \"dory2\", \"text-generation\", \"nvidia\", \"pytorch\", \"nemotron-labs\", \"dory\", \"conversational\", \"en\", \"dataset:nvidia/nemotron-post-training-v3\", \"dataset:nvidia/nemotron-pre-training-datasets\", \"arxiv:2610.12582\", \"license:other\", \"endpoints_compatible\", \"region:us\"]",
           "timestamp": "2026-12-22T17:51:58",
@@ -169,5 +152,5 @@
       ]
     }
   },
-  "summary": "**Summary of Key Developments:**\n\n1. **OpenAI Expands to Canada**: OpenAI is opening an office in Toronto, which will focus on hiring and utilizing local AI talent. This strategic move underscores the company's growing presence and interest in international markets.\n\n2. **Launch of ChatGPT Dot for Meetings**: ChatGPT Dot is an AI-powered meeting assistant designed to act on meeting participants' next steps. This innovative solution has the potential to revolutionize the way organizations conduct meetings and manage follow-ups.\n\n3. **GPT-Ada's Advancements in Physics and Game Development**: GPT-Ada, a new OpenAI model, has shown remarkable success in solving decades-old physics problems and contributing to the development of new games. This demonstrates the model's versatility and potential in various fields.\n\n4. **Introduction of GPT-6.2 Cyber**: OpenAI has unveiled GPT-6.2 Cyber, a model specifically designed for vulnerability research and binary reverse engineering. This marks the company's continued push into cybersecurity and a critical area of AI application.\n\n5. **Intelligent UI in ChatGPT**: OpenAI has introduced Intelligent UI, a new response format for ChatGPT. This breakthrough enables more efficient and natural human-AI interactions, further enhancing the user experience.\n\n6. **GPT-Live-1.2 with Full-Duplex Video**: OpenAI has enhanced its GPT-Live model to support full-duplex video, allowing real-time communication and more immersive interactions.\n\n**Trend: Expanding AI Applications**\n\nThe recent developments from OpenAI and Nvidia highlight the rapid expansion of AI applications across various sectors. From cybersecurity to physics, AI is becoming increasingly integral in tackling complex problems and enhancing user experiences. As AI technology continues to advance, we can expect to see more innovative solutions emerging in the coming years."
+  "summary": "**Key Developments and Insights:**\n\n* **OpenAI Expands Capabilities:** OpenAI has introduced several new features and models, including Sound Generation in ChatGPT and Codex, GPT-Ada, and OpenAI Voyager, which aims to provide companies and researchers with access to the next major leaps in AI capabilities.\n* **Advancements in Game Development:** OpenAI used GPT-Ada to build two games in two weeks, showcasing its capabilities in game development.\n* **Cybersecurity Model:** OpenAI introduced GPT-6.2 Cyber, a cybersecurity model for vulnerability research and binary reverse engineering.\n* **SEO Integration:** OpenAI integrated its technology with Screpy, allowing users to talk to their SEO data in ChatGPT, Claude, Cursor, and Codex.\n* **Enterprise Adoption:** OpenAI Chief Economist Ronnie Chatterji discussed the path to AGI running through the enterprise in a podcast, highlighting the importance of organizational change and token budgets.\n\n**Trend:** The trend of advancements in AI capabilities, particularly in language models and their applications, is becoming more prominent. Companies like OpenAI are pushing the boundaries of what is possible with AI, and their innovations are having a significant impact on various industries, from game development to cybersecurity."
 }
