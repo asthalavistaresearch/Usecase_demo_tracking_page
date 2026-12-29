@@ -1,9 +1,9 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-28T09:13:58.792Z",
+  "timestamp": "2026-12-29T09:00:21.957Z",
   "categories": {
     "news": {
-      "count": 10,
+      "count": 4,
       "items": [
         {
           "subject": "Product Hunt Launch: Sound Generation in ChatGPT and Codex",
@@ -40,60 +40,6 @@
           "extras": {
             "data_origin": "OpenAI News"
           }
-        },
-        {
-          "subject": "Product Hunt Launch: GPT-Ada",
-          "body": "OpenAI's new frontier model for chips, code and robots",
-          "timestamp": "2026-12-22T08:40:01",
-          "url": "https://www.producthunt.com/products/gpt-ada",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Introducing OpenAI Voyager",
-          "body": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-          "timestamp": "2026-12-22T04:00:02",
-          "url": "https://openai.com/index/voyager",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "GPT-Ada helps physicists make progress on decades-old problems",
-          "body": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-          "timestamp": "2026-12-22T04:00:02",
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "The next generation of game development",
-          "body": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-          "timestamp": "2026-12-22T04:00:02",
-          "url": "https://openai.com/index/next-generation-game-development",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "body": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-          "timestamp": "2026-12-22T04:00:02",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: SEO MCP by Screpy",
-          "body": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
-          "timestamp": "2026-12-21T10:07:01",
-          "url": "https://www.producthunt.com/products/screpy",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
         }
       ]
     },
@@ -101,29 +47,9 @@
       "count": 4,
       "items": [
         {
-          "subject": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-          "body": "[\"transformers\", \"safetensors\", \"nemotron_h\", \"text-generation\", \"nvidia\", \"nemotron-labs-cascade-3\", \"mixture-of-experts\", \"reasoning\", \"agentic-coding\", \"tool-use\", \"conversational\", \"custom_code\", \"base_model:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16\", \"base_model:finetune:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16\", \"license:other\", \"eval-results\", \"endpoints_compatible\", \"region:us\"]",
-          "timestamp": "2026-12-23T22:19:24",
-          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-          "extras": {
-            "data_origin": "huggingface",
-            "namespace": "nvidia"
-          }
-        },
-        {
-          "subject": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-          "body": "[\"llama.cpp\", \"gguf\", \"nvidia\", \"nemotron-labs\", \"dory\", \"text-generation\", \"en\", \"dataset:nvidia/nemotron-post-training-v3\", \"dataset:nvidia/nemotron-pre-training-datasets\", \"arxiv:2610.12582\", \"license:other\", \"endpoints_compatible\", \"region:us\", \"conversational\"]",
-          "timestamp": "2026-12-22T17:52:49",
-          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-          "extras": {
-            "data_origin": "huggingface",
-            "namespace": "nvidia"
-          }
-        },
-        {
           "subject": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
           "body": "[\"transformers\", \"safetensors\", \"dory2\", \"text-generation\", \"nvidia\", \"pytorch\", \"nemotron-labs\", \"dory\", \"conversational\", \"en\", \"dataset:nvidia/nemotron-post-training-v3\", \"dataset:nvidia/nemotron-pre-training-datasets\", \"arxiv:2610.12582\", \"license:other\", \"endpoints_compatible\", \"region:us\"]",
-          "timestamp": "2026-12-22T17:52:25",
+          "timestamp": "2026-12-28T19:39:56",
           "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
           "extras": {
             "data_origin": "huggingface",
@@ -133,8 +59,28 @@
         {
           "subject": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
           "body": "[\"transformers\", \"safetensors\", \"dory2\", \"text-generation\", \"nvidia\", \"pytorch\", \"nemotron-labs\", \"dory\", \"conversational\", \"en\", \"dataset:nvidia/nemotron-post-training-v3\", \"dataset:nvidia/nemotron-pre-training-datasets\", \"arxiv:2610.12582\", \"license:other\", \"endpoints_compatible\", \"region:us\"]",
-          "timestamp": "2026-12-22T17:51:58",
+          "timestamp": "2026-12-28T19:39:54",
           "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+          "extras": {
+            "data_origin": "huggingface",
+            "namespace": "nvidia"
+          }
+        },
+        {
+          "subject": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "body": "[\"llama.cpp\", \"gguf\", \"nvidia\", \"nemotron-labs\", \"dory\", \"text-generation\", \"en\", \"dataset:nvidia/nemotron-post-training-v3\", \"dataset:nvidia/nemotron-pre-training-datasets\", \"arxiv:2610.12582\", \"license:other\", \"endpoints_compatible\", \"region:us\", \"conversational\"]",
+          "timestamp": "2026-12-28T19:37:49",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "extras": {
+            "data_origin": "huggingface",
+            "namespace": "nvidia"
+          }
+        },
+        {
+          "subject": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "body": "[\"transformers\", \"safetensors\", \"nemotron_h\", \"text-generation\", \"nvidia\", \"nemotron-labs-cascade-3\", \"mixture-of-experts\", \"reasoning\", \"agentic-coding\", \"tool-use\", \"conversational\", \"custom_code\", \"base_model:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16\", \"base_model:finetune:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16\", \"license:other\", \"eval-results\", \"endpoints_compatible\", \"region:us\"]",
+          "timestamp": "2026-12-23T22:19:24",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
           "extras": {
             "data_origin": "huggingface",
             "namespace": "nvidia"
@@ -143,5 +89,5 @@
       ]
     }
   },
-  "summary": "Here are the key developments with insight, along with 4-6 bullet points and 1 trend:\n\n**Key Developments:**\n\n1. **OpenAI's Product Hunt Launches**: OpenAI has launched several new products on Product Hunt, including Sound Generation in ChatGPT and Codex, ChatGPT Dot for Meetings, GPT-Ada, and SEO MCP by Screpy.\n2. **GPT-Ada's Impact on Physics**: GPT-Ada has been used by physicists to model an accelerating universe and move closer to simulating the Standard Model in real time.\n3. **Introducing OpenAI Voyager**: OpenAI has introduced OpenAI Voyager, a program giving companies and researchers access to the next major leaps in AI capabilities.\n4. **NVIDIA's AI Model Releases**: NVIDIA has released several new AI models, including Nemotron-Labs-Cascade-3-30B-A3B, NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF, and NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4.\n\n**Bullet Points:**\n\n* OpenAI's product launches demonstrate its commitment to innovation and pushing the boundaries of AI capabilities.\n* GPT-Ada's impact on physics highlights the potential of AI to solve complex problems and make significant contributions to various fields.\n* OpenAI Voyager's introduction suggests a shift towards making AI capabilities more accessible to researchers and companies.\n* NVIDIA's AI model releases demonstrate the company's efforts to advance AI research and development.\n* The increasing focus on AI capabilities and their applications in various fields (e.g., physics, game development) highlights the growing importance of AI in modern society.\n\n**Trend:**\n\n* **Growing Importance of AI in Various Fields**: The increasing focus on AI capabilities and their applications in various fields (e.g., physics, game development) highlights the growing importance of AI in modern society. As AI continues to advance, we can expect to see more innovative applications and contributions to various fields."
+  "summary": "**Recent Developments Analysis**\n\nHere are the key findings with insight:\n\n* **OpenAI Expands Operations**: OpenAI is opening a new office in Toronto, Canada. This move indicates OpenAI's efforts to expand its geographical presence and tap into the Canadian talent pool.\n* **ChatGPT Upgrades**: ChatGPT has introduced new capabilities, including sound generation for games, videos, and animations through its open source tool, Codex. This development highlights the continuous advancements in AI and its applications.\n* **Meeting Assistants**: ChatGPT has also launched 'ChatGPT Dot for Meetings', an AI meeting assistant that helps with taking minutes and follow-ups, suggesting a rise in AI-powered productivity tools.\n* **Safety Guidelines**: OpenAI has shared an update on its approach to safety cases, emphasizing the importance of alignment, containment, and monitoring in AI development.\n* **New AI Models**: Nvidia has introduced several new AI models, including Dory2.0, Cascade-3, and Nemotron-Labs. These models demonstrate advancements in conversational AI, text generation, and other applications.\n\n**Trend:** The rapid expansion of AI capabilities and OpenAI's geographical presence suggests a growing trend towards increased adoption of AI technology in various industries, from gaming and video production to productivity tools and productivity. As AI becomes more integrated into daily life, it is likely to continue shaping the future of technology."
 }
