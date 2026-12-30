@@ -1,10 +1,28 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-29T09:00:21.957Z",
+  "timestamp": "2026-12-30T08:55:18.900Z",
   "categories": {
     "news": {
       "count": 4,
       "items": [
+        {
+          "subject": "Product Hunt Launch: NVIDIA Open Computer Agent (NOCA)",
+          "body": "Open-source AI agent for secure computer automation",
+          "timestamp": "2026-12-29T09:03:02",
+          "url": "https://www.producthunt.com/products/nvidia",
+          "extras": {
+            "data_origin": "Product Hunt"
+          }
+        },
+        {
+          "subject": "AWS: Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+          "body": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+          "timestamp": "2026-12-28T21:27:02",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+          "extras": {
+            "data_origin": "AWS AI News"
+          }
+        },
         {
           "subject": "Product Hunt Launch: Sound Generation in ChatGPT and Codex",
           "body": "Generate realistic sound for games, videos and animations",
@@ -21,24 +39,6 @@
           "url": "https://www.producthunt.com/products/openai",
           "extras": {
             "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "An update on OpenAI’s approach to safety cases",
-          "body": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-          "timestamp": "2026-12-23T04:00:02",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "extras": {
-            "data_origin": "OpenAI News"
-          }
-        },
-        {
-          "subject": "Opening an OpenAI Office in Canada",
-          "body": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-          "timestamp": "2026-12-23T04:00:02",
-          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-          "extras": {
-            "data_origin": "OpenAI News"
           }
         }
       ]
@@ -89,5 +89,5 @@
       ]
     }
   },
-  "summary": "**Recent Developments Analysis**\n\nHere are the key findings with insight:\n\n* **OpenAI Expands Operations**: OpenAI is opening a new office in Toronto, Canada. This move indicates OpenAI's efforts to expand its geographical presence and tap into the Canadian talent pool.\n* **ChatGPT Upgrades**: ChatGPT has introduced new capabilities, including sound generation for games, videos, and animations through its open source tool, Codex. This development highlights the continuous advancements in AI and its applications.\n* **Meeting Assistants**: ChatGPT has also launched 'ChatGPT Dot for Meetings', an AI meeting assistant that helps with taking minutes and follow-ups, suggesting a rise in AI-powered productivity tools.\n* **Safety Guidelines**: OpenAI has shared an update on its approach to safety cases, emphasizing the importance of alignment, containment, and monitoring in AI development.\n* **New AI Models**: Nvidia has introduced several new AI models, including Dory2.0, Cascade-3, and Nemotron-Labs. These models demonstrate advancements in conversational AI, text generation, and other applications.\n\n**Trend:** The rapid expansion of AI capabilities and OpenAI's geographical presence suggests a growing trend towards increased adoption of AI technology in various industries, from gaming and video production to productivity tools and productivity. As AI becomes more integrated into daily life, it is likely to continue shaping the future of technology."
+  "summary": "**Developments in AI Technology:**\n\n* **NVIDIA Open Computer Agent (NOCA)**: Released as an open-source AI agent for secure computer automation on Product Hunt.\n* **Amazon Bedrock Managed Agents for OpenAI (BMA)**: Introduced by AWS as a managed capability on Amazon Bedrock to run OpenAI's Codex agent loop.\n* **Sound Generation in ChatGPT and Codex**: Product Hunt launch for sound generation capabilities in OpenAI models for games, videos, and animations.\n* **ChatGPT Dot for Meetings**: Product Hunt launch for an AI meeting assistant that acts on next steps.\n* **NVIDIA Model Releases**: NVIDIA released several models on the Hugging Face platform, including Dory2.0-4B-NVFP4, Dory2.0-4B-BF16, and Nemotron-Labs-Cascade-3-30B-A3B, showcasing advancements in transformers, safetensors, and text generation capabilities.\n\n**Trend:**\nThe trend in AI technology is the increasing focus on creating more efficient, secure, and customizable AI models and agents. This is evident in the development of open-source AI agents like NOCA, the introduction of managed capabilities like Amazon Bedrock Managed Agents for OpenAI, and the advancement of models like Dory2.0 and Nemotron-Labs-Cascade-3-30B-A3B. As AI technology continues to evolve, we can expect to see more emphasis on security, customization, and efficiency in AI development."
 }
