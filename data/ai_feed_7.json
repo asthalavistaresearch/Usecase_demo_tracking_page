@@ -1,10 +1,19 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-30T08:55:18.900Z",
+  "timestamp": "2026-12-31T08:53:19.314Z",
   "categories": {
     "news": {
       "count": 4,
       "items": [
+        {
+          "subject": "The indispensable truth about the replaceable Huang and Nvidia",
+          "body": "The Yankees won 23 titles after Babe Ruth",
+          "timestamp": "2026-12-30T04:00:01",
+          "url": "https://fortune.com/2026/12/28/jensen-huang-nvidia-babe-ruth-replaceable-sonnenfeld/",
+          "extras": {
+            "data_origin": "Fortune"
+          }
+        },
         {
           "subject": "Product Hunt Launch: NVIDIA Open Computer Agent (NOCA)",
           "body": "Open-source AI agent for secure computer automation",
@@ -28,15 +37,6 @@
           "body": "Generate realistic sound for games, videos and animations",
           "timestamp": "2026-12-25T09:06:03",
           "url": "https://www.producthunt.com/products/openai-o3-mini",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
-        },
-        {
-          "subject": "Product Hunt Launch: ChatGPT Dot for Meetings",
-          "body": "An AI meeting assistant that acts on your next steps",
-          "timestamp": "2026-12-24T08:40:02",
-          "url": "https://www.producthunt.com/products/openai",
           "extras": {
             "data_origin": "Product Hunt"
           }
@@ -77,17 +77,17 @@
           }
         },
         {
-          "subject": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-          "body": "[\"transformers\", \"safetensors\", \"nemotron_h\", \"text-generation\", \"nvidia\", \"nemotron-labs-cascade-3\", \"mixture-of-experts\", \"reasoning\", \"agentic-coding\", \"tool-use\", \"conversational\", \"custom_code\", \"base_model:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16\", \"base_model:finetune:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16\", \"license:other\", \"eval-results\", \"endpoints_compatible\", \"region:us\"]",
-          "timestamp": "2026-12-23T22:19:24",
-          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "subject": "niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "body": "[\"gguf\", \"NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF\", \"quantized\", \"imatrix\", \"llama.cpp\", \"llama\", \"chat\", \"conversational\", \"edge-ai\", \"4b\", \"nemotron\", \"dory\", \"looped\", \"text-generation\", \"en\", \"base_model:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF\", \"base_model:quantized:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF\", \"license:other\", \"endpoints_compatible\", \"region:us\"]",
+          "timestamp": "2026-12-24T11:16:00",
+          "url": "https://huggingface.co/niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
           "extras": {
             "data_origin": "huggingface",
-            "namespace": "nvidia"
+            "namespace": "niruai"
           }
         }
       ]
     }
   },
-  "summary": "**Developments in AI Technology:**\n\n* **NVIDIA Open Computer Agent (NOCA)**: Released as an open-source AI agent for secure computer automation on Product Hunt.\n* **Amazon Bedrock Managed Agents for OpenAI (BMA)**: Introduced by AWS as a managed capability on Amazon Bedrock to run OpenAI's Codex agent loop.\n* **Sound Generation in ChatGPT and Codex**: Product Hunt launch for sound generation capabilities in OpenAI models for games, videos, and animations.\n* **ChatGPT Dot for Meetings**: Product Hunt launch for an AI meeting assistant that acts on next steps.\n* **NVIDIA Model Releases**: NVIDIA released several models on the Hugging Face platform, including Dory2.0-4B-NVFP4, Dory2.0-4B-BF16, and Nemotron-Labs-Cascade-3-30B-A3B, showcasing advancements in transformers, safetensors, and text generation capabilities.\n\n**Trend:**\nThe trend in AI technology is the increasing focus on creating more efficient, secure, and customizable AI models and agents. This is evident in the development of open-source AI agents like NOCA, the introduction of managed capabilities like Amazon Bedrock Managed Agents for OpenAI, and the advancement of models like Dory2.0 and Nemotron-Labs-Cascade-3-30B-A3B. As AI technology continues to evolve, we can expect to see more emphasis on security, customization, and efficiency in AI development."
+  "summary": "**Key Developments:**\n\n* **Nvidia's NOCA and Dory2.0 models:** Nvidia has released an open-source AI agent called NVIDIA Open Computer Agent (NOCA) for secure computer automation. Additionally, models like Dory2.0, released to the Hugging Face model hub, demonstrate the firm's advancements in large language models.\n* **AWS Amazon Bedrock Managed Agents for OpenAI (BMA):** AWS has launched a managed agent service for OpenAI's Codex, enabling users to run stateful, long-running agents while keeping inference and session state on Amazon Bedrock.\n* **Product Hunt Launches:** On Product Hunt, two notable launches were announced: Sound Generation in ChatGPT and Codex, which generates realistic sound for games, videos, and animations, and NOCA.\n* **Nvidia-Nemotron-Labs-Dory2.0-4B-GGUF:** A model named Nvidia-Nemotron-Labs-Dory2.0-4B-GGUF, released by niruai on Hugging Face, is a variant of the above-mentioned Dory2.0 model, demonstrating the ongoing development of AI models.\n\n**Trend:**\nThe recent trend in AI development points towards the increasing focus on **Secure and Managed AI Solutions**. As AI technology becomes more pervasive, companies like Nvidia, AWS, and OpenAI are working on developing robust and secure solutions for managing and running large-scale AI models. This shift towards managed solutions will pave the way for more widespread adoption of AI in industries like finance, healthcare, and more."
 }
