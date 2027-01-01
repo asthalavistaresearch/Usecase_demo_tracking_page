@@ -1,9 +1,9 @@
 {
   "cutoff": 7,
-  "timestamp": "2026-12-31T08:53:19.314Z",
+  "timestamp": "2027-01-01T09:11:58.978Z",
   "categories": {
     "news": {
-      "count": 4,
+      "count": 3,
       "items": [
         {
           "subject": "The indispensable truth about the replaceable Huang and Nvidia",
@@ -31,25 +31,26 @@
           "extras": {
             "data_origin": "AWS AI News"
           }
-        },
-        {
-          "subject": "Product Hunt Launch: Sound Generation in ChatGPT and Codex",
-          "body": "Generate realistic sound for games, videos and animations",
-          "timestamp": "2026-12-25T09:06:03",
-          "url": "https://www.producthunt.com/products/openai-o3-mini",
-          "extras": {
-            "data_origin": "Product Hunt"
-          }
         }
       ]
     },
     "models": {
-      "count": 4,
+      "count": 3,
       "items": [
         {
+          "subject": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "body": "[\"llama.cpp\", \"gguf\", \"nvidia\", \"nemotron-labs\", \"dory\", \"text-generation\", \"en\", \"dataset:nvidia/nemotron-post-training-v3\", \"dataset:nvidia/nemotron-pre-training-datasets\", \"arxiv:2612.47240\", \"arxiv:2610.12582\", \"license:other\", \"endpoints_compatible\", \"region:us\", \"conversational\"]",
+          "timestamp": "2026-12-31T06:12:20",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "extras": {
+            "data_origin": "huggingface",
+            "namespace": "nvidia"
+          }
+        },
+        {
           "subject": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
-          "body": "[\"transformers\", \"safetensors\", \"dory2\", \"text-generation\", \"nvidia\", \"pytorch\", \"nemotron-labs\", \"dory\", \"conversational\", \"en\", \"dataset:nvidia/nemotron-post-training-v3\", \"dataset:nvidia/nemotron-pre-training-datasets\", \"arxiv:2610.12582\", \"license:other\", \"endpoints_compatible\", \"region:us\"]",
-          "timestamp": "2026-12-28T19:39:56",
+          "body": "[\"transformers\", \"safetensors\", \"dory2\", \"text-generation\", \"nvidia\", \"pytorch\", \"nemotron-labs\", \"dory\", \"conversational\", \"en\", \"dataset:nvidia/nemotron-post-training-v3\", \"dataset:nvidia/nemotron-pre-training-datasets\", \"arxiv:2612.47240\", \"arxiv:2610.12582\", \"license:other\", \"endpoints_compatible\", \"region:us\"]",
+          "timestamp": "2026-12-31T06:03:37",
           "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
           "extras": {
             "data_origin": "huggingface",
@@ -58,36 +59,16 @@
         },
         {
           "subject": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-          "body": "[\"transformers\", \"safetensors\", \"dory2\", \"text-generation\", \"nvidia\", \"pytorch\", \"nemotron-labs\", \"dory\", \"conversational\", \"en\", \"dataset:nvidia/nemotron-post-training-v3\", \"dataset:nvidia/nemotron-pre-training-datasets\", \"arxiv:2610.12582\", \"license:other\", \"endpoints_compatible\", \"region:us\"]",
-          "timestamp": "2026-12-28T19:39:54",
+          "body": "[\"transformers\", \"safetensors\", \"dory2\", \"text-generation\", \"nvidia\", \"pytorch\", \"nemotron-labs\", \"dory\", \"conversational\", \"en\", \"dataset:nvidia/nemotron-post-training-v3\", \"dataset:nvidia/nemotron-pre-training-datasets\", \"arxiv:2612.47240\", \"arxiv:2610.12582\", \"license:other\", \"endpoints_compatible\", \"region:us\"]",
+          "timestamp": "2026-12-31T06:02:09",
           "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
           "extras": {
             "data_origin": "huggingface",
             "namespace": "nvidia"
           }
-        },
-        {
-          "subject": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-          "body": "[\"llama.cpp\", \"gguf\", \"nvidia\", \"nemotron-labs\", \"dory\", \"text-generation\", \"en\", \"dataset:nvidia/nemotron-post-training-v3\", \"dataset:nvidia/nemotron-pre-training-datasets\", \"arxiv:2610.12582\", \"license:other\", \"endpoints_compatible\", \"region:us\", \"conversational\"]",
-          "timestamp": "2026-12-28T19:37:49",
-          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-          "extras": {
-            "data_origin": "huggingface",
-            "namespace": "nvidia"
-          }
-        },
-        {
-          "subject": "niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-          "body": "[\"gguf\", \"NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF\", \"quantized\", \"imatrix\", \"llama.cpp\", \"llama\", \"chat\", \"conversational\", \"edge-ai\", \"4b\", \"nemotron\", \"dory\", \"looped\", \"text-generation\", \"en\", \"base_model:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF\", \"base_model:quantized:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF\", \"license:other\", \"endpoints_compatible\", \"region:us\"]",
-          "timestamp": "2026-12-24T11:16:00",
-          "url": "https://huggingface.co/niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-          "extras": {
-            "data_origin": "huggingface",
-            "namespace": "niruai"
-          }
         }
       ]
     }
   },
-  "summary": "**Key Developments:**\n\n* **Nvidia's NOCA and Dory2.0 models:** Nvidia has released an open-source AI agent called NVIDIA Open Computer Agent (NOCA) for secure computer automation. Additionally, models like Dory2.0, released to the Hugging Face model hub, demonstrate the firm's advancements in large language models.\n* **AWS Amazon Bedrock Managed Agents for OpenAI (BMA):** AWS has launched a managed agent service for OpenAI's Codex, enabling users to run stateful, long-running agents while keeping inference and session state on Amazon Bedrock.\n* **Product Hunt Launches:** On Product Hunt, two notable launches were announced: Sound Generation in ChatGPT and Codex, which generates realistic sound for games, videos, and animations, and NOCA.\n* **Nvidia-Nemotron-Labs-Dory2.0-4B-GGUF:** A model named Nvidia-Nemotron-Labs-Dory2.0-4B-GGUF, released by niruai on Hugging Face, is a variant of the above-mentioned Dory2.0 model, demonstrating the ongoing development of AI models.\n\n**Trend:**\nThe recent trend in AI development points towards the increasing focus on **Secure and Managed AI Solutions**. As AI technology becomes more pervasive, companies like Nvidia, AWS, and OpenAI are working on developing robust and secure solutions for managing and running large-scale AI models. This shift towards managed solutions will pave the way for more widespread adoption of AI in industries like finance, healthcare, and more."
+  "summary": "**Key Developments:**\n\n* **Nvidia's AI advancements**: Nvidia has released several AI-related models and products, including the Nvidia Open Computer Agent (NOCA) on Product Hunt and Amazon Bedrock Managed Agents for OpenAI (BMA) on AWS. These announcements suggest Nvidia's continued focus on AI development.\n* **OpenAI's partnership with AWS**: Amazon's release of BMA for OpenAI indicates a deepening partnership between AWS and OpenAI. This collaboration could lead to more AI-powered services and applications in the future.\n* **Hugging Face model releases**: Nvidia has published several models on the Hugging Face repository, including NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF, NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4, and NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16. These models suggest Nvidia's efforts in developing high-performance AI models.\n* **Fortune's article on Nvidia's Huang**: A recent article on Fortune highlights Jensen Huang's leadership at Nvidia and draws parallels with Babe Ruth's baseball career, emphasizing the importance of replacement in innovation. This article provides insight into the strategic thinking behind Nvidia's success.\n\n**Trend: Consolidation of AI leadership**\n\nA notable trend emerging in this data is the consolidation of AI leadership among a few major players. Nvidia, Amazon, and OpenAI are making significant strides in AI development, with collaborations and product releases that reinforce their positions as leaders in the field. This trend may indicate a shift towards a more concentrated AI ecosystem, where a smaller set of dominant players drive innovation and shape the industry's trajectory."
 }
