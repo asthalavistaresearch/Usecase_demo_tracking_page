@@ -1,6 +1,6 @@
 {
   "cutoff": 7,
-  "timestamp": "2027-01-01T09:11:58.978Z",
+  "timestamp": "2027-01-02T08:44:16.309Z",
   "categories": {
     "news": {
       "count": 3,
@@ -35,7 +35,7 @@
       ]
     },
     "models": {
-      "count": 3,
+      "count": 4,
       "items": [
         {
           "subject": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
@@ -66,9 +66,19 @@
             "data_origin": "huggingface",
             "namespace": "nvidia"
           }
+        },
+        {
+          "subject": "javiermtinez/NVIDIA-Nemotron-Labs-Dory2.0-4B-abliterated-GGUF",
+          "body": "[\"gguf\", \"dory2\", \"nemotron\", \"abliterated\", \"uncensored\", \"llama.cpp\", \"text-generation\", \"en\", \"base_model:javiermtinez/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-abliterated\", \"base_model:quantized:javiermtinez/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-abliterated\", \"license:other\", \"endpoints_compatible\", \"region:us\", \"conversational\"]",
+          "timestamp": "2026-12-28T21:38:10",
+          "url": "https://huggingface.co/javiermtinez/NVIDIA-Nemotron-Labs-Dory2.0-4B-abliterated-GGUF",
+          "extras": {
+            "data_origin": "huggingface",
+            "namespace": "javiermtinez"
+          }
         }
       ]
     }
   },
-  "summary": "**Key Developments:**\n\n* **Nvidia's AI advancements**: Nvidia has released several AI-related models and products, including the Nvidia Open Computer Agent (NOCA) on Product Hunt and Amazon Bedrock Managed Agents for OpenAI (BMA) on AWS. These announcements suggest Nvidia's continued focus on AI development.\n* **OpenAI's partnership with AWS**: Amazon's release of BMA for OpenAI indicates a deepening partnership between AWS and OpenAI. This collaboration could lead to more AI-powered services and applications in the future.\n* **Hugging Face model releases**: Nvidia has published several models on the Hugging Face repository, including NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF, NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4, and NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16. These models suggest Nvidia's efforts in developing high-performance AI models.\n* **Fortune's article on Nvidia's Huang**: A recent article on Fortune highlights Jensen Huang's leadership at Nvidia and draws parallels with Babe Ruth's baseball career, emphasizing the importance of replacement in innovation. This article provides insight into the strategic thinking behind Nvidia's success.\n\n**Trend: Consolidation of AI leadership**\n\nA notable trend emerging in this data is the consolidation of AI leadership among a few major players. Nvidia, Amazon, and OpenAI are making significant strides in AI development, with collaborations and product releases that reinforce their positions as leaders in the field. This trend may indicate a shift towards a more concentrated AI ecosystem, where a smaller set of dominant players drive innovation and shape the industry's trajectory."
+  "summary": "Based on the provided data, here are the key developments with insights:\n\n* **Nvidia's AI advancements**: Nvidia has been continuously releasing new AI models, including the Dory 2.0, a conversational AI model that has been trained on various datasets. This demonstrates Nvidia's commitment to advancing AI technology.\n* **Launch of NVIDIA Open Computer Agent (NOCA)**: Nvidia has launched an open-source AI agent for secure computer automation, which will allow developers to build and run stateful, long-running agents.\n* **Amazon Web Services (AWS) partnership**: AWS has introduced Amazon Bedrock Managed Agents for OpenAI, which will run OpenAI's Codex agent loop as a managed capability on Amazon Bedrock. This partnership will enable users to build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute they control.\n* **New models on Hugging Face**: Several new models, including three NVIDIA-Nemotron-Labs-Dory2.0-4B models, have been released on Hugging Face. These models showcase the advancements in AI technology and provide developers with a range of options for building conversational AI models.\n\nTrend: **Increased focus on conversational AI**: The recent developments in Nvidia and Amazon Web Services indicate a growing focus on conversational AI, with companies releasing new models and partnering to provide developers with tools and infrastructure to build and deploy conversational AI models. This trend is expected to continue, with more companies investing in conversational AI and its applications in various industries."
 }
